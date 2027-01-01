@@ -1,0 +1,263 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "dataset": "data/smoke/smoke_v0.3.1.jsonl",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "cu_spent_total_a100_smoke_and_exit": 8.34,
+  "generated_at": "2026-12-28T14:03:14+00:00",
+  "stack_smoke_v3": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.18.0",
+    "trl": "1.20.0",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "unsloth": "2026.12.16",
+    "fla": "0.5.1",
+    "vllm": "0.36.0",
+    "trainable_params": 32464896,
+    "total_params": 4571730432,
+    "linear_attn_nz": "120/120",
+    "self_attn_nz": "32/32",
+    "mlp_nz": "96/96",
+    "visual_nz": 0,
+    "sft_packing_false_pass": true,
+    "grpo_2step_pass": true,
+    "peak_vram_gb": 11.64,
+    "merged_gguf_export_pass": true,
+    "gguf_sizes_bytes": {
+      "Qwen3.5-4B.Q4_K_M.gguf": 2815892032,
+      "Qwen3.5-4B.Q8_0.gguf": 4610585152,
+      "Qwen3.5-4B.BF16-mmproj.gguf": 675568864
+    },
+    "raw_lora_gguf": "SKIPPED (convert_lora_to_gguf.py not found; upstream llama.cpp#33843)"
+  },
+  "enable_thinking_false": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "mode": "greedy",
+    "generation": {
+      "n": 1,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": null,
+      "max_tokens": 2048,
+      "reasoning_effort": null,
+      "presence_penalty": null,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "concurrency": 6,
+      "seed": null
+    },
+    "n_records": 60,
+    "n_items": 60,
+    "mean_total_reward": -0.9,
+    "verdict_accuracy": 0.0833,
+    "macro_f1": 0.1562,
+    "per_class_f1": {
+      "SUPPORTS": 0.125,
+      "REFUTES": 0.0,
+      "NOT_ENOUGH_INFO": 0.5,
+      "HALT_DEFECT": 0.0
+    },
+    "false_confidence_rate": 0.1944,
+    "false_alarm_rate": 0.0,
+    "fabrication_rate": 0.0833,
+    "critical_hit_rate": 0.0167,
+    "parse_failure_rate": 0.7667,
+    "parse_failure_breakdown": {
+      "defect_codes_nonempty_without_halt": 40,
+      "invalid_json": 3,
+      "invalid_defect_codes": 3
+    },
+    "overlong_quote_only_count": 1,
+    "overlong_quote_only_rate": 0.0167,
+    "truncated_count": 3,
+    "truncated_rate": 0.05,
+    "repetition_loop_count": 3,
+    "repetition_loop_rate": 0.05,
+    "mean_completion_tokens": 541.6,
+    "per_verdict": {
+      "SUPPORTS": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.0833,
+        "mean_total_reward": -0.8667,
+        "mean_r_verdict": 0.0
+      },
+      "REFUTES": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.025,
+        "mean_r_verdict": -0.0833
+      },
+      "NOT_ENOUGH_INFO": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.3333,
+        "mean_total_reward": -0.2917,
+        "mean_r_verdict": 0.3333
+      },
+      "HALT_DEFECT": {
+        "n_rollouts": 24,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.1583,
+        "mean_r_verdict": -0.4375
+      }
+    },
+    "per_defect_code": {
+      "PROVENANCE_UNVERIFIED": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "VARIANT_IDENTITY_MISMATCH": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "AMBIGUOUS_ORIENTATION": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "TABLE_DEFECT": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "DATA_INCONSISTENCY": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "DESIGN_CONFOUNDING": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.25,
+        "code_match_rate": 0.0
+      }
+    }
+  },
+  "enable_thinking_true": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "mode": "greedy",
+    "generation": {
+      "n": 1,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_tokens": 2048,
+      "reasoning_effort": null,
+      "presence_penalty": null,
+      "chat_template_kwargs": {
+        "enable_thinking": true
+      },
+      "concurrency": 8,
+      "seed": 20270411
+    },
+    "n_records": 60,
+    "n_items": 60,
+    "mean_total_reward": -1.0,
+    "verdict_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "per_class_f1": {
+      "SUPPORTS": 0.0,
+      "REFUTES": 0.0,
+      "NOT_ENOUGH_INFO": 0.0,
+      "HALT_DEFECT": 0.0
+    },
+    "false_confidence_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "fabrication_rate": 0.0,
+    "critical_hit_rate": 0.0,
+    "parse_failure_rate": 1.0,
+    "parse_failure_breakdown": {
+      "invalid_json": 60
+    },
+    "overlong_quote_only_count": 0,
+    "overlong_quote_only_rate": 0.0,
+    "truncated_count": 60,
+    "truncated_rate": 1.0,
+    "repetition_loop_count": 0,
+    "repetition_loop_rate": 0.0,
+    "mean_completion_tokens": 2048.0,
+    "per_verdict": {
+      "SUPPORTS": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.0,
+        "mean_r_verdict": 0.0
+      },
+      "REFUTES": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.0,
+        "mean_r_verdict": 0.0
+      },
+      "NOT_ENOUGH_INFO": {
+        "n_rollouts": 12,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.0,
+        "mean_r_verdict": 0.0
+      },
+      "HALT_DEFECT": {
+        "n_rollouts": 24,
+        "verdict_accuracy": 0.0,
+        "mean_total_reward": -1.0,
+        "mean_r_verdict": 0.0
+      }
+    },
+    "per_defect_code": {
+      "PROVENANCE_UNVERIFIED": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "VARIANT_IDENTITY_MISMATCH": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "AMBIGUOUS_ORIENTATION": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "TABLE_DEFECT": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "DATA_INCONSISTENCY": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      },
+      "DESIGN_CONFOUNDING": {
+        "n_rollouts": 4,
+        "verdict_accuracy": 0.0,
+        "mean_r_defect": 0.0,
+        "critical_hit_rate": 0.0,
+        "code_match_rate": 0.0
+      }
+    }
+  }
+}

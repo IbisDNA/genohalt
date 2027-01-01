@@ -1,0 +1,240 @@
+{
+  "schema": "genohalt-v0.4e-source-redacted",
+  "bal_acc_tol": 0.03,
+  "splits": {
+    "train": {
+      "4class": {
+        "n": 1530,
+        "class_counts": {
+          "NOT_ENOUGH_INFO": 306,
+          "SUPPORTS": 306,
+          "HALT_DEFECT": 612,
+          "REFUTES": 306
+        },
+        "majority_accuracy": 0.4,
+        "majority_macro_f1": 0.1429,
+        "chance_balanced_accuracy": 0.25,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": false,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.2893,
+            "macro_f1": 0.1413,
+            "balanced_accuracy": 0.1885
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.3224,
+            "macro_f1": 0.1793,
+            "balanced_accuracy": 0.2199
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.3096,
+            "macro_f1": 0.2046,
+            "balanced_accuracy": 0.2289
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      },
+      "binary_hard_nei_vs_sr": {
+        "n": 765,
+        "class_counts": {
+          "SUPPORTS": 612,
+          "NOT_ENOUGH_INFO": 153
+        },
+        "majority_accuracy": 0.8,
+        "majority_macro_f1": 0.4444,
+        "chance_balanced_accuracy": 0.5,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": true,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.7582,
+            "macro_f1": 0.4312,
+            "balanced_accuracy": 0.4739
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.776,
+            "macro_f1": 0.4389,
+            "balanced_accuracy": 0.4858
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.695,
+            "macro_f1": 0.4181,
+            "balanced_accuracy": 0.4393
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      }
+    },
+    "val": {
+      "4class": {
+        "n": 150,
+        "class_counts": {
+          "NOT_ENOUGH_INFO": 30,
+          "SUPPORTS": 30,
+          "HALT_DEFECT": 60,
+          "REFUTES": 30
+        },
+        "majority_accuracy": 0.4,
+        "majority_macro_f1": 0.1429,
+        "chance_balanced_accuracy": 0.25,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": false,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.34,
+            "macro_f1": 0.1453,
+            "balanced_accuracy": 0.2153
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.2378,
+            "macro_f1": 0.1192,
+            "balanced_accuracy": 0.1514
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.2244,
+            "macro_f1": 0.1243,
+            "balanced_accuracy": 0.1486
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      },
+      "binary_hard_nei_vs_sr": {
+        "n": 75,
+        "class_counts": {
+          "SUPPORTS": 60,
+          "NOT_ENOUGH_INFO": 15
+        },
+        "majority_accuracy": 0.8,
+        "majority_macro_f1": 0.4444,
+        "chance_balanced_accuracy": 0.5,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": true,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.7244,
+            "macro_f1": 0.42,
+            "balanced_accuracy": 0.4528
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.6444,
+            "macro_f1": 0.3915,
+            "balanced_accuracy": 0.4028
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.6844,
+            "macro_f1": 0.4059,
+            "balanced_accuracy": 0.4278
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      }
+    },
+    "gold": {
+      "4class": {
+        "n": 300,
+        "class_counts": {
+          "HALT_DEFECT": 120,
+          "SUPPORTS": 60,
+          "REFUTES": 60,
+          "NOT_ENOUGH_INFO": 60
+        },
+        "majority_accuracy": 0.4,
+        "majority_macro_f1": 0.1429,
+        "chance_balanced_accuracy": 0.25,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": false,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.3678,
+            "macro_f1": 0.196,
+            "balanced_accuracy": 0.2486
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.3133,
+            "macro_f1": 0.2415,
+            "balanced_accuracy": 0.2597
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.2989,
+            "macro_f1": 0.2425,
+            "balanced_accuracy": 0.2507
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      },
+      "binary_hard_nei_vs_sr": {
+        "n": 150,
+        "class_counts": {
+          "SUPPORTS": 120,
+          "NOT_ENOUGH_INFO": 30
+        },
+        "majority_accuracy": 0.8,
+        "majority_macro_f1": 0.4444,
+        "chance_balanced_accuracy": 0.5,
+        "balanced_accuracy_tol": 0.03,
+        "macro_f1_le_majority": true,
+        "cv_folds": 5,
+        "cv_seeds": [
+          20270411,
+          20270412,
+          20270413
+        ],
+        "models": {
+          "nb_min_df_1": {
+            "accuracy": 0.7978,
+            "macro_f1": 0.4438,
+            "balanced_accuracy": 0.4986
+          },
+          "nb_min_df_2": {
+            "accuracy": 0.5978,
+            "macro_f1": 0.3838,
+            "balanced_accuracy": 0.3819
+          },
+          "nb_min_df_3": {
+            "accuracy": 0.6133,
+            "macro_f1": 0.3906,
+            "balanced_accuracy": 0.3917
+          }
+        },
+        "gate_passed": true,
+        "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+      }
+    }
+  }
+}

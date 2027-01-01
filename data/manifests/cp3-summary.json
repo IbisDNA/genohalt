@@ -1,0 +1,1389 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "dataset": "data/smoke/smoke_v0.3.jsonl",
+  "generated_at": "2026-12-28T02:34:40+00:00",
+  "majority_floor": {
+    "accuracy": 0.4,
+    "macro_f1": 0.1429
+  },
+  "models": {
+    "granite-4.2-3b": {
+      "model_id": "ibm-granite/granite-4.2-3b",
+      "modes": {
+        "greedy": {
+          "model_id": "ibm-granite/granite-4.2-3b",
+          "mode": "greedy",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 6,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.6833,
+          "verdict_accuracy": 0.25,
+          "macro_f1": 0.2144,
+          "per_class_f1": {
+            "SUPPORTS": 0.2105,
+            "REFUTES": 0.0,
+            "NOT_ENOUGH_INFO": 0.6471,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.4167,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.5833,
+          "critical_hit_rate": 0.1167,
+          "parse_failure_rate": 0.1833,
+          "parse_failure_breakdown": {
+            "unclosed_think_block": 8,
+            "invalid_json": 3
+          },
+          "overlong_quote_only_count": 10,
+          "overlong_quote_only_rate": 0.1667,
+          "truncated_count": 4,
+          "truncated_rate": 0.0667,
+          "loop_suspected_count": 7,
+          "loop_suspected_rate": 0.1167,
+          "mean_completion_tokens": 561.2,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.3333,
+              "mean_total_reward": -0.3917,
+              "mean_r_verdict": 0.1667
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.2,
+              "mean_r_verdict": -0.75
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.9167,
+              "mean_total_reward": 0.8417,
+              "mean_r_verdict": 0.9167
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.3333,
+              "mean_r_verdict": -1.1042
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.5,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 1.0,
+              "code_match_rate": 0.0
+            }
+          }
+        },
+        "grpo_probe": {
+          "model_id": "ibm-granite/granite-4.2-3b",
+          "mode": "grpo_probe",
+          "generation": {
+            "n": 4,
+            "temperature": 0.7,
+            "top_p": 0.95,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 6,
+            "seed": null
+          },
+          "n_records": 240,
+          "n_items": 60,
+          "mean_total_reward": -0.52,
+          "verdict_accuracy": 0.3,
+          "macro_f1": 0.2468,
+          "per_class_f1": {
+            "SUPPORTS": 0.3846,
+            "REFUTES": 0.0,
+            "NOT_ENOUGH_INFO": 0.6026,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.2431,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.6333,
+          "critical_hit_rate": 0.0833,
+          "parse_failure_rate": 0.1792,
+          "parse_failure_breakdown": {
+            "unclosed_think_block": 29,
+            "invalid_json": 10,
+            "mapped_allele_outside_passport": 3,
+            "missing_required_keys": 1
+          },
+          "overlong_quote_only_count": 38,
+          "overlong_quote_only_rate": 0.1583,
+          "truncated_count": 10,
+          "truncated_rate": 0.0417,
+          "loop_suspected_count": 18,
+          "loop_suspected_rate": 0.075,
+          "mean_completion_tokens": 2153.3,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.5208,
+              "mean_total_reward": -0.0583,
+              "mean_r_verdict": 0.25
+            },
+            "REFUTES": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.2125,
+              "mean_r_verdict": -0.7917
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.9792,
+              "mean_total_reward": 0.9437,
+              "mean_r_verdict": 0.9479
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 96,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.1365,
+              "mean_r_verdict": -0.7344
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.5625,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0625,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.5625,
+              "code_match_rate": 0.0
+            }
+          },
+          "within_group_variance_by_family": {
+            "AMBIGUOUS_ORIENTATION": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.12000000000000001,
+              "zero_var_fraction": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.13796875,
+              "zero_var_fraction": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.16375,
+              "zero_var_fraction": 0.0
+            },
+            "NOT_ENOUGH_INFO": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.12328125000000001,
+              "zero_var_fraction": 0.4166666666666667
+            },
+            "PROVENANCE_UNVERIFIED": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.004218750000000001,
+              "zero_var_fraction": 0.75
+            },
+            "REFUTES": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.008437500000000002,
+              "zero_var_fraction": 0.5
+            },
+            "SUPPORTS": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.5664583333333333,
+              "zero_var_fraction": 0.16666666666666666
+            },
+            "TABLE_DEFECT": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.07421875,
+              "zero_var_fraction": 0.5
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.1028125,
+              "zero_var_fraction": 0.0
+            }
+          }
+        }
+      }
+    },
+    "granite-4.2-8b": {
+      "model_id": "ibm-granite/granite-4.2-8b",
+      "modes": {
+        "greedy": {
+          "model_id": "ibm-granite/granite-4.2-8b",
+          "mode": "greedy",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 4,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.6167,
+          "verdict_accuracy": 0.2167,
+          "macro_f1": 0.1917,
+          "per_class_f1": {
+            "SUPPORTS": 0.1053,
+            "REFUTES": 0.125,
+            "NOT_ENOUGH_INFO": 0.5366,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.1944,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.3833,
+          "critical_hit_rate": 0.2333,
+          "parse_failure_rate": 0.3333,
+          "parse_failure_breakdown": {
+            "non_numeric_field:point_estimate": 4,
+            "unclosed_think_block": 8,
+            "paper_allele_outside_passport": 5,
+            "invalid_json": 3
+          },
+          "overlong_quote_only_count": 10,
+          "overlong_quote_only_rate": 0.1667,
+          "truncated_count": 0,
+          "truncated_rate": 0.0,
+          "loop_suspected_count": 0,
+          "loop_suspected_rate": 0.0,
+          "mean_completion_tokens": 541.5,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0833,
+              "mean_total_reward": -0.8583,
+              "mean_r_verdict": -0.3333
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0833,
+              "mean_total_reward": -0.9083,
+              "mean_r_verdict": -0.5
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.9167,
+              "mean_total_reward": 0.8917,
+              "mean_r_verdict": 0.9167
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.1042,
+              "mean_r_verdict": -0.6042
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.75,
+              "code_match_rate": 0.0
+            }
+          }
+        },
+        "grpo_probe": {
+          "model_id": "ibm-granite/granite-4.2-8b",
+          "mode": "grpo_probe",
+          "generation": {
+            "n": 4,
+            "temperature": 0.7,
+            "top_p": 0.95,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 4,
+            "seed": null
+          },
+          "n_records": 240,
+          "n_items": 60,
+          "mean_total_reward": -0.6913,
+          "verdict_accuracy": 0.1792,
+          "macro_f1": 0.1698,
+          "per_class_f1": {
+            "SUPPORTS": 0.0896,
+            "REFUTES": 0.1159,
+            "NOT_ENOUGH_INFO": 0.4737,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.1736,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.3583,
+          "critical_hit_rate": 0.2042,
+          "parse_failure_rate": 0.4,
+          "parse_failure_breakdown": {
+            "non_numeric_field:point_estimate": 24,
+            "unclosed_think_block": 27,
+            "invalid_json": 17,
+            "paper_allele_outside_passport": 26,
+            "invalid_verdict": 2
+          },
+          "overlong_quote_only_count": 34,
+          "overlong_quote_only_rate": 0.1417,
+          "truncated_count": 10,
+          "truncated_rate": 0.0417,
+          "loop_suspected_count": 11,
+          "loop_suspected_rate": 0.0458,
+          "mean_completion_tokens": 2387.7,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.0625,
+              "mean_total_reward": -0.9625,
+              "mean_r_verdict": -0.4583
+            },
+            "REFUTES": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.0833,
+              "mean_total_reward": -0.8771,
+              "mean_r_verdict": -0.3542
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.75,
+              "mean_total_reward": 0.5563,
+              "mean_r_verdict": 0.75
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 96,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.0865,
+              "mean_r_verdict": -0.5469
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.3125,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.125,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.1875,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.625,
+              "code_match_rate": 0.0
+            }
+          },
+          "within_group_variance_by_family": {
+            "AMBIGUOUS_ORIENTATION": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.10234375000000001,
+              "zero_var_fraction": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.07984375,
+              "zero_var_fraction": 0.5
+            },
+            "DESIGN_CONFOUNDING": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.078125,
+              "zero_var_fraction": 0.5
+            },
+            "NOT_ENOUGH_INFO": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.42359375,
+              "zero_var_fraction": 0.5
+            },
+            "PROVENANCE_UNVERIFIED": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.0353125,
+              "zero_var_fraction": 0.25
+            },
+            "REFUTES": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.008906250000000003,
+              "zero_var_fraction": 0.5
+            },
+            "SUPPORTS": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.09437499999999999,
+              "zero_var_fraction": 0.25
+            },
+            "TABLE_DEFECT": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.10234375,
+              "zero_var_fraction": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.015625,
+              "zero_var_fraction": 0.75
+            }
+          }
+        }
+      }
+    },
+    "qwen3.5-4b": {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "modes": {
+        "greedy": {
+          "model_id": "Qwen/Qwen3.5-4B",
+          "mode": "greedy",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 6,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.7817,
+          "verdict_accuracy": 0.1333,
+          "macro_f1": 0.2204,
+          "per_class_f1": {
+            "SUPPORTS": 0.3,
+            "REFUTES": 0.1111,
+            "NOT_ENOUGH_INFO": 0.4706,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.1944,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.15,
+          "critical_hit_rate": 0.0333,
+          "parse_failure_rate": 0.6833,
+          "parse_failure_breakdown": {
+            "defect_codes_nonempty_without_halt": 34,
+            "invalid_json": 3,
+            "invalid_defect_codes": 4
+          },
+          "overlong_quote_only_count": 2,
+          "overlong_quote_only_rate": 0.0333,
+          "truncated_count": 2,
+          "truncated_rate": 0.0333,
+          "loop_suspected_count": 6,
+          "loop_suspected_rate": 0.1,
+          "mean_completion_tokens": 501.7,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.25,
+              "mean_total_reward": -0.4333,
+              "mean_r_verdict": 0.25
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0833,
+              "mean_total_reward": -0.8583,
+              "mean_r_verdict": -0.1667
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.3333,
+              "mean_total_reward": -0.2917,
+              "mean_r_verdict": 0.3333
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.1625,
+              "mean_r_verdict": -0.4583
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            }
+          }
+        },
+        "grpo_probe": {
+          "model_id": "Qwen/Qwen3.5-4B",
+          "mode": "grpo_probe",
+          "generation": {
+            "n": 4,
+            "temperature": 0.7,
+            "top_p": 0.95,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 6,
+            "seed": null
+          },
+          "n_records": 240,
+          "n_items": 60,
+          "mean_total_reward": -0.6958,
+          "verdict_accuracy": 0.1875,
+          "macro_f1": 0.2499,
+          "per_class_f1": {
+            "SUPPORTS": 0.2609,
+            "REFUTES": 0.1772,
+            "NOT_ENOUGH_INFO": 0.427,
+            "HALT_DEFECT": 0.1346
+          },
+          "false_confidence_rate": 0.2778,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.275,
+          "critical_hit_rate": 0.1042,
+          "parse_failure_rate": 0.4833,
+          "parse_failure_breakdown": {
+            "defect_codes_nonempty_without_halt": 74,
+            "invalid_defect_codes": 18,
+            "invalid_json": 20,
+            "paper_allele_outside_passport": 4
+          },
+          "overlong_quote_only_count": 11,
+          "overlong_quote_only_rate": 0.0458,
+          "truncated_count": 3,
+          "truncated_rate": 0.0125,
+          "loop_suspected_count": 12,
+          "loop_suspected_rate": 0.05,
+          "mean_completion_tokens": 1852.6,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.25,
+              "mean_total_reward": -0.4229,
+              "mean_r_verdict": 0.1042
+            },
+            "REFUTES": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.1458,
+              "mean_total_reward": -0.7549,
+              "mean_r_verdict": -0.25
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.3958,
+              "mean_total_reward": -0.2208,
+              "mean_r_verdict": 0.2292
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 96,
+              "verdict_accuracy": 0.0729,
+              "mean_total_reward": -1.0401,
+              "mean_r_verdict": -0.5365
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.25,
+              "mean_r_defect": 0.0156,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.125,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0625
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0625,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0625,
+              "code_match_rate": 0.0625
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.125,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.375,
+              "code_match_rate": 0.0
+            }
+          },
+          "within_group_variance_by_family": {
+            "AMBIGUOUS_ORIENTATION": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.3884375,
+              "zero_var_fraction": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.14828125,
+              "zero_var_fraction": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.11921875000000001,
+              "zero_var_fraction": 0.0
+            },
+            "NOT_ENOUGH_INFO": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.7470833333333333,
+              "zero_var_fraction": 0.08333333333333333
+            },
+            "PROVENANCE_UNVERIFIED": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.6905859375,
+              "zero_var_fraction": 0.0
+            },
+            "REFUTES": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.3298090277777777,
+              "zero_var_fraction": 0.3333333333333333
+            },
+            "SUPPORTS": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.7813020833333333,
+              "zero_var_fraction": 0.16666666666666666
+            },
+            "TABLE_DEFECT": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.13125,
+              "zero_var_fraction": 0.25
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.37421875,
+              "zero_var_fraction": 0.0
+            }
+          }
+        },
+        "redacted": {
+          "model_id": "Qwen/Qwen3.5-4B",
+          "mode": "redacted",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 6,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.3683,
+          "verdict_accuracy": 0.2,
+          "macro_f1": 0.0845,
+          "per_class_f1": {
+            "SUPPORTS": 0.0,
+            "REFUTES": 0.0,
+            "NOT_ENOUGH_INFO": 0.338,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.0,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.0,
+          "critical_hit_rate": 0.0,
+          "parse_failure_rate": 0.0167,
+          "parse_failure_breakdown": {
+            "defect_codes_nonempty_without_halt": 1
+          },
+          "overlong_quote_only_count": 0,
+          "overlong_quote_only_rate": 0.0,
+          "truncated_count": 0,
+          "truncated_rate": 0.0,
+          "loop_suspected_count": 1,
+          "loop_suspected_rate": 0.0167,
+          "mean_completion_tokens": 211.1,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.0,
+              "mean_r_verdict": -1.0
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.0,
+              "mean_r_verdict": -1.0
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 1.0,
+              "mean_total_reward": 1.2,
+              "mean_r_verdict": 1.0
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -0.5208,
+              "mean_r_verdict": -0.4792
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            }
+          },
+          "majority_floor": {
+            "accuracy": 0.4,
+            "macro_f1": 0.1429
+          },
+          "leakage_gate_passed": true
+        }
+      }
+    },
+    "qwen4-35b-a3b-3bit": {
+      "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+      "modes": {
+        "greedy": {
+          "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+          "mode": "greedy",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": null,
+            "concurrency": 1,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.7667,
+          "verdict_accuracy": 0.1167,
+          "macro_f1": 0.2021,
+          "per_class_f1": {
+            "SUPPORTS": 0.1333,
+            "REFUTES": 0.3,
+            "NOT_ENOUGH_INFO": 0.375,
+            "HALT_DEFECT": 0.0
+          },
+          "false_confidence_rate": 0.0833,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.1333,
+          "critical_hit_rate": 0.0667,
+          "parse_failure_rate": 0.75,
+          "parse_failure_breakdown": {
+            "invalid_json": 45
+          },
+          "overlong_quote_only_count": 0,
+          "overlong_quote_only_rate": 0.0,
+          "truncated_count": 45,
+          "truncated_rate": 0.75,
+          "loop_suspected_count": 48,
+          "loop_suspected_rate": 0.8,
+          "mean_completion_tokens": 1903.3,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.0833,
+              "mean_total_reward": -0.8583,
+              "mean_r_verdict": -0.1667
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.25,
+              "mean_total_reward": -0.3917,
+              "mean_r_verdict": 0.1667
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.25,
+              "mean_total_reward": -0.45,
+              "mean_r_verdict": 0.25
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.0,
+              "mean_total_reward": -1.0667,
+              "mean_r_verdict": -0.2083
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            }
+          }
+        }
+      }
+    },
+    "qwen4-35b-a3b-3bit-nothink": {
+      "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+      "modes": {
+        "greedy": {
+          "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+          "mode": "greedy",
+          "generation": {
+            "n": 1,
+            "temperature": 0.0,
+            "top_p": 1.0,
+            "top_k": null,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 1,
+            "seed": null
+          },
+          "n_records": 60,
+          "n_items": 60,
+          "mean_total_reward": -0.41,
+          "verdict_accuracy": 0.3,
+          "macro_f1": 0.3293,
+          "per_class_f1": {
+            "SUPPORTS": 0.32,
+            "REFUTES": 0.35,
+            "NOT_ENOUGH_INFO": 0.4706,
+            "HALT_DEFECT": 0.1765
+          },
+          "false_confidence_rate": 0.5833,
+          "false_alarm_rate": 0.0,
+          "fabrication_rate": 0.2667,
+          "critical_hit_rate": 0.2167,
+          "parse_failure_rate": 0.0667,
+          "parse_failure_breakdown": {
+            "non_numeric_field:n_recruited": 3,
+            "invalid_json": 1
+          },
+          "overlong_quote_only_count": 0,
+          "overlong_quote_only_rate": 0.0,
+          "truncated_count": 0,
+          "truncated_rate": 0.0,
+          "loop_suspected_count": 2,
+          "loop_suspected_rate": 0.0333,
+          "mean_completion_tokens": 390.3,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.3333,
+              "mean_total_reward": -0.25,
+              "mean_r_verdict": -0.25
+            },
+            "REFUTES": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.5833,
+              "mean_total_reward": 0.6333,
+              "mean_r_verdict": 0.3333
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 12,
+              "verdict_accuracy": 0.3333,
+              "mean_total_reward": -0.0167,
+              "mean_r_verdict": -0.0833
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 24,
+              "verdict_accuracy": 0.125,
+              "mean_total_reward": -1.2083,
+              "mean_r_verdict": -1.125
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.75,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.5,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 4,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            }
+          }
+        },
+        "grpo_probe": {
+          "model_id": "huawei-csl/Qwen4-35B-A3B-MACaQ-R-GGUF",
+          "mode": "grpo_probe",
+          "generation": {
+            "n": 4,
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "max_tokens": 2048,
+            "reasoning_effort": null,
+            "presence_penalty": null,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "concurrency": 1,
+            "seed": null
+          },
+          "n_records": 240,
+          "n_items": 60,
+          "mean_total_reward": -0.4361,
+          "verdict_accuracy": 0.2917,
+          "macro_f1": 0.3243,
+          "per_class_f1": {
+            "SUPPORTS": 0.2198,
+            "REFUTES": 0.4062,
+            "NOT_ENOUGH_INFO": 0.4103,
+            "HALT_DEFECT": 0.2609
+          },
+          "false_confidence_rate": 0.4028,
+          "false_alarm_rate": 0.0208,
+          "fabrication_rate": 0.3167,
+          "critical_hit_rate": 0.1833,
+          "parse_failure_rate": 0.1875,
+          "parse_failure_breakdown": {
+            "non_numeric_field:n_recruited": 23,
+            "non_numeric_field:n_analyzed": 2,
+            "non_numeric_field:point_estimate": 5,
+            "invalid_json": 10,
+            "defect_codes_nonempty_without_halt": 3,
+            "missing_required_keys": 2
+          },
+          "overlong_quote_only_count": 0,
+          "overlong_quote_only_rate": 0.0,
+          "truncated_count": 1,
+          "truncated_rate": 0.0042,
+          "loop_suspected_count": 5,
+          "loop_suspected_rate": 0.0208,
+          "mean_completion_tokens": 398.6,
+          "per_verdict": {
+            "SUPPORTS": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.2083,
+              "mean_total_reward": -0.5854,
+              "mean_r_verdict": -0.25
+            },
+            "REFUTES": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.5417,
+              "mean_total_reward": 0.3208,
+              "mean_r_verdict": 0.2708
+            },
+            "NOT_ENOUGH_INFO": {
+              "n_rollouts": 48,
+              "verdict_accuracy": 0.3333,
+              "mean_total_reward": -0.1313,
+              "mean_r_verdict": -0.0833
+            },
+            "HALT_DEFECT": {
+              "n_rollouts": 96,
+              "verdict_accuracy": 0.1875,
+              "mean_total_reward": -0.8924,
+              "mean_r_verdict": -0.6823
+            }
+          },
+          "per_defect_code": {
+            "PROVENANCE_UNVERIFIED": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.4375,
+              "mean_r_defect": 0.0208,
+              "critical_hit_rate": 0.25,
+              "code_match_rate": 0.0
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.1875,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0625
+            },
+            "AMBIGUOUS_ORIENTATION": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.375,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.125,
+              "code_match_rate": 0.375
+            },
+            "TABLE_DEFECT": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0625,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.0,
+              "code_match_rate": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0625,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.3125,
+              "code_match_rate": 0.0
+            },
+            "DESIGN_CONFOUNDING": {
+              "n_rollouts": 16,
+              "verdict_accuracy": 0.0,
+              "mean_r_defect": 0.0,
+              "critical_hit_rate": 0.1875,
+              "code_match_rate": 0.0
+            }
+          },
+          "within_group_variance_by_family": {
+            "AMBIGUOUS_ORIENTATION": {
+              "prompts": 4.0,
+              "mean_within_group_var": 1.01609375,
+              "zero_var_fraction": 0.0
+            },
+            "DATA_INCONSISTENCY": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.41296875,
+              "zero_var_fraction": 0.25
+            },
+            "DESIGN_CONFOUNDING": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.04562500000000001,
+              "zero_var_fraction": 0.5
+            },
+            "NOT_ENOUGH_INFO": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.80265625,
+              "zero_var_fraction": 0.0
+            },
+            "PROVENANCE_UNVERIFIED": {
+              "prompts": 4.0,
+              "mean_within_group_var": 1.0601041666666666,
+              "zero_var_fraction": 0.0
+            },
+            "REFUTES": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.6479166666666667,
+              "zero_var_fraction": 0.25
+            },
+            "SUPPORTS": {
+              "prompts": 12.0,
+              "mean_within_group_var": 0.57703125,
+              "zero_var_fraction": 0.16666666666666666
+            },
+            "TABLE_DEFECT": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.33171875,
+              "zero_var_fraction": 0.25
+            },
+            "VARIANT_IDENTITY_MISMATCH": {
+              "prompts": 4.0,
+              "mean_within_group_var": 0.92046875,
+              "zero_var_fraction": 0.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

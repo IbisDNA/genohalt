@@ -1,0 +1,263 @@
+{
+  "n_key": 60,
+  "n_rated": 60,
+  "partial": false,
+  "verdict_4class": {
+    "kappa": 0.7489,
+    "percent_agreement": 0.8167,
+    "confusion_matrix_gold_rows_human_cols": {
+      "SUPPORTS": {
+        "SUPPORTS": 9,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 3,
+        "HALT_DEFECT": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 0,
+        "REFUTES": 8,
+        "NOT_ENOUGH_INFO": 4,
+        "HALT_DEFECT": 0
+      },
+      "NOT_ENOUGH_INFO": {
+        "SUPPORTS": 0,
+        "REFUTES": 1,
+        "NOT_ENOUGH_INFO": 11,
+        "HALT_DEFECT": 0
+      },
+      "HALT_DEFECT": {
+        "SUPPORTS": 1,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 2,
+        "HALT_DEFECT": 21
+      }
+    }
+  },
+  "halt_vs_nonhalt": {
+    "kappa": 0.8936,
+    "percent_agreement": 0.95,
+    "confusion_matrix_gold_rows_human_cols": {
+      "NON_HALT": {
+        "NON_HALT": 36,
+        "HALT_DEFECT": 0
+      },
+      "HALT_DEFECT": {
+        "NON_HALT": 3,
+        "HALT_DEFECT": 21
+      }
+    }
+  },
+  "exact_verdict_and_code_set_agreement_all": 0.8167,
+  "exact_defect_code_set_agreement_on_gold_halt": {
+    "n": 24,
+    "exact_matches": 21,
+    "rate": 0.875
+  },
+  "per_defect_binary_all_items": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    }
+  },
+  "per_defect_binary_on_gold_halt": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    }
+  },
+  "n_disagreements": 11,
+  "disagreements": [
+    {
+      "dc_id": "dc-v04-006",
+      "item_id": "gold-v04-0094",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Claim says 'in serum'; paper reports no serum result. G has OR 1.48 (1.17\u20131.87), so SUPPORTS if the specimen is ignored"
+    },
+    {
+      "dc_id": "dc-v04-007",
+      "item_id": "gold-v04-0003",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Mendelian randomization: OR 0.84 is per protein level (TNFSF13), not per allele, and the allele's effect on the protein isn't shown. Would be REFUTES if read per allele (EA is A)."
+    },
+    {
+      "dc_id": "dc-v04-017",
+      "item_id": "gold-v04-0265",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "EA is A, OR 1.13 (1.08\u20131.18), so G lowers HCM risk"
+    },
+    {
+      "dc_id": "dc-v04-022",
+      "item_id": "gold-v04-0171",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "T1 ORs are for periodontitis, not coronary artery disease; no CAD result for this SNP on the page. Would be SUPPORTS if misread as CAD (EA is C, OR 1.59)."
+    },
+    {
+      "dc_id": "dc-v04-027",
+      "item_id": "gold-v04-0176",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "P3 says C is more common in cases, P4 says the dominant model is significant, but no OR or CI on the page; T1 is primers. SUPPORTS if wording alone counts. Duplicate 'Primer pair' header."
+    },
+    {
+      "dc_id": "dc-v04-031",
+      "item_id": "gold-v04-0220",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Claim says 'in serum'; paper has no serum result for cancer risk. EA is C, OR 0.64 (0.52\u20130.79), so T raises risk; REFUTES if the specimen is ignored"
+    },
+    {
+      "dc_id": "dc-v04-033",
+      "item_id": "gold-v04-0266",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Mendelian randomization: OR 1.26 is per CR1 protein level, not per allele. Same SNP has two ORs for PILRA and PILRB, which confirms it. Would be REFUTES if read per allele (EA is T)."
+    },
+    {
+      "dc_id": "dc-v04-040",
+      "item_id": "gold-v04-0010",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Mendelian randomization: OR 0.74 is per CD40 protein level, not per allele. Would be SUPPORTS if read per allele (EA is G)."
+    },
+    {
+      "dc_id": "dc-v04-047",
+      "item_id": "gold-v04-0211",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "DATA_INCONSISTENCY"
+      ],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "T is risk allele, HR 1.76 (p = 0.0012) from first AAB to T1D in one subgroup, so G lowers risk. Other results cross 1.0."
+    },
+    {
+      "dc_id": "dc-v04-049",
+      "item_id": "gold-v04-0072",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "VARIANT_IDENTITY_MISMATCH"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "rs17066096 not in T1. P2 calls it MS-associated but gives no OR or allele. Claim also says 'in serum'. P-value typo '01105' is on another SNP's row."
+    },
+    {
+      "dc_id": "dc-v04-059",
+      "item_id": "gold-v04-0196",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "G has OR 0.82 (0.55\u20131.21) for eczema alone and 0.77 for asthma alone, no clear effect. 1.43 is for atopic march, a different outcome."
+    }
+  ]
+}

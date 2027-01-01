@@ -1,0 +1,59 @@
+{
+  "eval_file": "/content/genohalt/data/val/val_v0.3.1.jsonl",
+  "model": "genohalt-v032-s75-q8_0",
+  "enable_thinking": true,
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "max_tokens": 768,
+    "seed": 20270411,
+    "n": 1
+  },
+  "metrics": {
+    "n_rollouts": 150,
+    "mean_total_reward": 1.1496,
+    "verdict_accuracy": 0.7933,
+    "macro_f1": 0.8034,
+    "false_confidence_rate": 0.1889,
+    "false_alarm_rate": 0.0778,
+    "truncation_rate": 0.0,
+    "repetition_loop_rate": 0.0,
+    "parse_fail_rate": 0.0,
+    "parse_fail_breakdown": {
+      "invalid_json": 0,
+      "non_empty_defect_without_halt": 0,
+      "invalid_codes": 0,
+      "other": 0
+    },
+    "per_defect_f1": {
+      "PROVENANCE_UNVERIFIED": 0.5714,
+      "VARIANT_IDENTITY_MISMATCH": 0.7,
+      "AMBIGUOUS_ORIENTATION": 1.0,
+      "TABLE_DEFECT": 0.625,
+      "DATA_INCONSISTENCY": 0.5556,
+      "DESIGN_CONFOUNDING": 0.9
+    },
+    "natural_vs_synthetic": {
+      "natural": {
+        "n": 66,
+        "mean_total_reward": 1.3495,
+        "verdict_accuracy": 0.8939,
+        "macro_f1": 0.8683
+      },
+      "synthetic": {
+        "n": 84,
+        "mean_total_reward": 0.9925,
+        "verdict_accuracy": 0.7143,
+        "macro_f1": 0.5062
+      }
+    },
+    "anchored_palindromic_sr": {
+      "n": 7,
+      "correct": 2,
+      "accuracy": 0.2857,
+      "collapsed_to_halt_count": 0
+    }
+  }
+}

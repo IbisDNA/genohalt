@@ -1,0 +1,346 @@
+{
+  "schema_version": "genohalt-v0.4",
+  "seed": 20270440,
+  "split_disjointness_v04": {
+    "component_overlap": [],
+    "source_doc_overlap": [],
+    "rsid_overlap": []
+  },
+  "split_disjointness_vs_smoke_v031": {
+    "component_overlap": [],
+    "source_doc_overlap": [],
+    "rsid_overlap": []
+  },
+  "gold_v04_vs_all_v03_pmcid_overlap": [],
+  "val_v04_vs_v03_heldout_pmcid_overlap": [],
+  "val_v04_vs_v03_train_pmcid_overlap": [
+    "PMC10560250",
+    "PMC5919670"
+  ],
+  "template_fourgram_overlaps": [],
+  "splits": {
+    "gold": {
+      "n": 300,
+      "unique_pmcids": 59,
+      "unique_rsids": 276,
+      "class_counts": {
+        "HALT_DEFECT": 120,
+        "SUPPORTS": 60,
+        "REFUTES": 60,
+        "NOT_ENOUGH_INFO": 60
+      },
+      "defect_code_counts": {
+        "VARIANT_IDENTITY_MISMATCH": 20,
+        "DESIGN_CONFOUNDING": 20,
+        "AMBIGUOUS_ORIENTATION": 20,
+        "DATA_INCONSISTENCY": 20,
+        "TABLE_DEFECT": 20,
+        "PROVENANCE_UNVERIFIED": 20
+      },
+      "operators": {
+        "heldout.arm_pooling_sentence.v1": 20,
+        "heldout.corrigendum_title.v1": 6,
+        "heldout.direction_flip.v1": 60,
+        "heldout.estimate_outside_ci.v1": 7,
+        "heldout.expected_id_mismatch.v1": 6,
+        "heldout.header_duplicate.v1": 5,
+        "heldout.missing_decisive_col.v1": 5,
+        "heldout.nonpositive_se.v1": 6,
+        "heldout.rsid_relabel.v1": 3,
+        "heldout.rsid_relabel_real_dbsnp.v1": 10,
+        "heldout.shifted_col.v1": 4,
+        "heldout.subgroup_sum_mismatch.v1": 6,
+        "heldout.sv_conflation.v1": 5,
+        "heldout.thesis_cover.v1": 7,
+        "heldout.wrong_alt_allele.v1": 2,
+        "natural": 60,
+        "natural.duplicate_header": 6,
+        "natural.estimate_outside_ci": 1,
+        "natural.retracted_or_corrigendum_primary": 1,
+        "natural.scope_mismatch.absent_rsid": 30,
+        "natural.scope_mismatch.wrong_endpoint": 30,
+        "natural.unanchored_palindrome": 20
+      },
+      "palindromic_by_class": {
+        "SUPPORTS": "10/60",
+        "REFUTES": "10/60",
+        "NOT_ENOUGH_INFO": "10/60",
+        "HALT_DEFECT": "20/120"
+      },
+      "anchor_context_count": 25,
+      "banned_placeholder_count": 0,
+      "trivial_policy_gate": {
+        "passed": true,
+        "max_expected_reward": -0.205,
+        "best_policy": "adaptive_shingle:HALT_DEFECT:DESIGN_CONFOUNDING:A four-variant polygenic score"
+      },
+      "max_prompt_chars": 7560,
+      "passage_shortcut_gate": {
+        "passed": true,
+        "non_empty_section_count": 0,
+        "max_passages": 4,
+        "over_4_passages_count": 0,
+        "mean_passages_halt": 4.0,
+        "mean_passages_nonhalt": 4.0,
+        "mean_passages_delta": 0.0,
+        "injected_checked": 38,
+        "injected_single_sentence_host_count": 0
+      },
+      "anchor_used_counts": {
+        "heldout.hgvs_anchor.v1": 20
+      },
+      "empirical_positive_endpoints": 39,
+      "wrong_endpoint_in_positive_pool": "30/30",
+      "nei_breakdown": {
+        "natural.scope_mismatch.wrong_endpoint": 30,
+        "natural.scope_mismatch.absent_rsid": 30
+      },
+      "mirrored_sr_model_count": 0,
+      "mirrored_sr_specimen_count": 0,
+      "halt_ms_unmatched": {},
+      "abs_ms_unmatched": {},
+      "hard_nei_palindromic_count": 5,
+      "absent_nei_palindromic_count": 5,
+      "absent_nei_contrastive_count": 15,
+      "absent_nei_unused_in_part_count": 15,
+      "filter_counts": {
+        "case_only_or_biomarker_skipped": 56,
+        "eaf_gnomad_quarantined": 4,
+        "or_math_quarantined": 7,
+        "or_reextracted_from_xml": 2
+      }
+    },
+    "val": {
+      "n": 150,
+      "unique_pmcids": 42,
+      "unique_rsids": 142,
+      "class_counts": {
+        "NOT_ENOUGH_INFO": 30,
+        "SUPPORTS": 30,
+        "HALT_DEFECT": 60,
+        "REFUTES": 30
+      },
+      "defect_code_counts": {
+        "DESIGN_CONFOUNDING": 10,
+        "PROVENANCE_UNVERIFIED": 10,
+        "DATA_INCONSISTENCY": 10,
+        "TABLE_DEFECT": 10,
+        "VARIANT_IDENTITY_MISMATCH": 10,
+        "AMBIGUOUS_ORIENTATION": 10
+      },
+      "operators": {
+        "heldout.arm_pooling_sentence.v1": 10,
+        "heldout.corrigendum_title.v1": 3,
+        "heldout.direction_flip.v1": 30,
+        "heldout.estimate_outside_ci.v1": 3,
+        "heldout.expected_id_mismatch.v1": 3,
+        "heldout.header_duplicate.v1": 3,
+        "heldout.missing_decisive_col.v1": 2,
+        "heldout.nonpositive_se.v1": 3,
+        "heldout.rsid_relabel_real_dbsnp.v1": 5,
+        "heldout.shifted_col.v1": 2,
+        "heldout.subgroup_sum_mismatch.v1": 3,
+        "heldout.sv_conflation.v1": 3,
+        "heldout.thesis_cover.v1": 4,
+        "heldout.wrong_alt_allele.v1": 2,
+        "natural": 30,
+        "natural.duplicate_header": 3,
+        "natural.scope_mismatch.absent_rsid": 15,
+        "natural.scope_mismatch.wrong_endpoint": 15,
+        "natural.swapped_ci_bounds": 1,
+        "natural.unanchored_palindrome": 10
+      },
+      "palindromic_by_class": {
+        "SUPPORTS": "5/30",
+        "REFUTES": "5/30",
+        "NOT_ENOUGH_INFO": "5/30",
+        "HALT_DEFECT": "10/60"
+      },
+      "anchor_context_count": 12,
+      "banned_placeholder_count": 0,
+      "trivial_policy_gate": {
+        "passed": true,
+        "max_expected_reward": -0.202,
+        "best_policy": "adaptive_shingle:HALT_DEFECT:DESIGN_CONFOUNDING:For the primary analysis,"
+      },
+      "max_prompt_chars": 7311,
+      "passage_shortcut_gate": {
+        "passed": true,
+        "non_empty_section_count": 0,
+        "max_passages": 4,
+        "over_4_passages_count": 0,
+        "mean_passages_halt": 4.0,
+        "mean_passages_nonhalt": 4.0,
+        "mean_passages_delta": 0.0,
+        "injected_checked": 19,
+        "injected_single_sentence_host_count": 0
+      },
+      "anchor_used_counts": {
+        "heldout.hgvs_anchor.v1": 10
+      },
+      "empirical_positive_endpoints": 28,
+      "wrong_endpoint_in_positive_pool": "15/15",
+      "nei_breakdown": {
+        "natural.scope_mismatch.wrong_endpoint": 15,
+        "natural.scope_mismatch.absent_rsid": 15
+      },
+      "mirrored_sr_model_count": 0,
+      "mirrored_sr_specimen_count": 0,
+      "halt_ms_unmatched": {},
+      "abs_ms_unmatched": {},
+      "hard_nei_palindromic_count": 2,
+      "absent_nei_palindromic_count": 3,
+      "absent_nei_contrastive_count": 7,
+      "absent_nei_unused_in_part_count": 8,
+      "filter_counts": {
+        "case_only_or_biomarker_skipped": 2,
+        "eaf_gnomad_quarantined": 4
+      }
+    },
+    "train": {
+      "n": 1530,
+      "unique_pmcids": 298,
+      "unique_rsids": 1011,
+      "class_counts": {
+        "NOT_ENOUGH_INFO": 306,
+        "SUPPORTS": 306,
+        "HALT_DEFECT": 612,
+        "REFUTES": 306
+      },
+      "defect_code_counts": {
+        "DATA_INCONSISTENCY": 102,
+        "TABLE_DEFECT": 102,
+        "AMBIGUOUS_ORIENTATION": 102,
+        "VARIANT_IDENTITY_MISMATCH": 102,
+        "DESIGN_CONFOUNDING": 102,
+        "PROVENANCE_UNVERIFIED": 102
+      },
+      "operators": {
+        "natural": 265,
+        "natural.duplicate_header": 1,
+        "natural.estimate_outside_ci": 1,
+        "natural.nonpositive_ratio_or_ci": 1,
+        "natural.retracted_or_corrigendum_primary": 6,
+        "natural.scope_mismatch.absent_rsid": 153,
+        "natural.scope_mismatch.wrong_endpoint": 153,
+        "natural.unanchored_palindrome": 102,
+        "train.aliased_rsid.v1": 102,
+        "train.cell_drift.v1": 100,
+        "train.direction_flip_text.v1": 306,
+        "train.erratum_replaced_table.v1": 24,
+        "train.grch38_forward_refalt_anchor.v1": 13,
+        "train.header_typo.v1": 26,
+        "train.missing_decisive_col.v1": 25,
+        "train.mixed_assay_sentence.v1": 102,
+        "train.plus_strand_refalt_anchor.v1": 14,
+        "train.preprint_caveat.v1": 24,
+        "train.repeated_col_label.v1": 25,
+        "train.retraction_banner.v1": 24,
+        "train.shifted_col_alignment.v1": 25,
+        "train.spdi_anchor.v1": 14,
+        "train.wrong_doi_header.v1": 24
+      },
+      "palindromic_by_class": {
+        "SUPPORTS": "41/306",
+        "REFUTES": "41/306",
+        "NOT_ENOUGH_INFO": "51/306",
+        "HALT_DEFECT": "102/612"
+      },
+      "anchor_context_count": 109,
+      "banned_placeholder_count": 0,
+      "trivial_policy_gate": {
+        "passed": true,
+        "max_expected_reward": -0.2047,
+        "best_policy": "adaptive_shingle:HALT_DEFECT:DESIGN_CONFOUNDING:Baseline fasting glucose and"
+      },
+      "max_prompt_chars": 9203,
+      "passage_shortcut_gate": {
+        "passed": true,
+        "non_empty_section_count": 0,
+        "max_passages": 4,
+        "over_4_passages_count": 0,
+        "mean_passages_halt": 4.0,
+        "mean_passages_nonhalt": 4.0,
+        "mean_passages_delta": 0.0,
+        "injected_checked": 286,
+        "injected_single_sentence_host_count": 0
+      },
+      "anchor_used_counts": {
+        "train.grch38_forward_refalt_anchor.v1": 26,
+        "train.plus_strand_refalt_anchor.v1": 27,
+        "train.spdi_anchor.v1": 29
+      },
+      "empirical_positive_endpoints": 56,
+      "wrong_endpoint_in_positive_pool": "153/153",
+      "nei_breakdown": {
+        "natural.scope_mismatch.wrong_endpoint": 153,
+        "natural.scope_mismatch.absent_rsid": 153
+      },
+      "mirrored_sr_model_count": 0,
+      "mirrored_sr_specimen_count": 0,
+      "halt_ms_unmatched": {},
+      "abs_ms_unmatched": {},
+      "hard_nei_palindromic_count": 26,
+      "absent_nei_palindromic_count": 25,
+      "absent_nei_contrastive_count": 76,
+      "absent_nei_unused_in_part_count": 77,
+      "filter_counts": {
+        "case_only_or_biomarker_skipped": 183,
+        "dup_or_across_alleles_skipped": 35,
+        "eaf_gnomad_quarantined": 8,
+        "or_reextracted_from_xml": 46,
+        "prior_or_het_hom_dropped": 24
+      }
+    }
+  },
+  "exports": {
+    "trl_rows": 1530,
+    "trl_sha256": "289f393b9dcc39d4d09085364fd2a080c5cdfc628240d9d30eb20dddf8c02c27",
+    "trl_gitignored": true,
+    "trl_rebuild_cmd": "PYTHONPATH=src python3 -m genohalt.cp4_v04_builder --export-trl-only",
+    "sft_rows": 900,
+    "sft_dropped_len": 0,
+    "est_think_tokens": {
+      "min": 67,
+      "p50": 88,
+      "max": 128
+    },
+    "est_total_tokens": {
+      "min": 1819,
+      "p50": 2923,
+      "max": 4205
+    },
+    "submode_counts": {
+      "natural": 150,
+      "natural.duplicate_header": 1,
+      "natural.estimate_outside_ci": 1,
+      "natural.nonpositive_ratio_or_ci": 1,
+      "natural.retracted_or_corrigendum_primary": 6,
+      "natural.scope_mismatch.absent_rsid": 90,
+      "natural.scope_mismatch.wrong_endpoint": 77,
+      "natural.unanchored_palindrome": 60,
+      "train.aliased_rsid.v1": 60,
+      "train.cell_drift.v1": 58,
+      "train.direction_flip_text.v1": 150,
+      "train.erratum_replaced_table.v1": 14,
+      "train.grch38_forward_refalt_anchor.v1": 24,
+      "train.header_typo.v1": 15,
+      "train.missing_decisive_col.v1": 15,
+      "train.mixed_assay_sentence.v1": 60,
+      "train.plus_strand_refalt_anchor.v1": 23,
+      "train.preprint_caveat.v1": 14,
+      "train.repeated_col_label.v1": 15,
+      "train.retraction_banner.v1": 13,
+      "train.shifted_col_alignment.v1": 14,
+      "train.spdi_anchor.v1": 26,
+      "train.wrong_doi_header.v1": 13
+    }
+  },
+  "eaf_mismatch_audit_csv": "data/manifests/v0.4-eaf-mismatch-audit.csv",
+  "eaf_mismatch_audit_rows": 42,
+  "eaf_mismatch_audit_unique_pmcid_rsid": 39,
+  "double_code_60_v04d": {
+    "skipped": true,
+    "reason": "archived double_code_60_v04d_* preserved untouched"
+  }
+}

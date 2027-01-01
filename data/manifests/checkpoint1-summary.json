@@ -1,0 +1,23 @@
+{
+  "seed_pairs": 400,
+  "seed_pairs_palindromic": 200,
+  "unique_pmcids": 196,
+  "attempted": 130,
+  "accepted_articles": 70,
+  "rejected_articles": 60,
+  "reject_reasons": {
+    "license_rejected": 50,
+    "fetch_failed": 10
+  },
+  "license_classes": {
+    "CC BY": 70
+  },
+  "passports_built": 87,
+  "passports_palindromic": 57,
+  "triage_flags": 4,
+  "triage_rules": {
+    "duplicate_headers": 1,
+    "palindrome_unanchored": 3
+  },
+  "provenance_candidates": 40
+}

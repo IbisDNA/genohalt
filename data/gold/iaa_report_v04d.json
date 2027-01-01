@@ -1,0 +1,214 @@
+{
+  "n_key": 60,
+  "n_rated": 60,
+  "partial": false,
+  "verdict_4class": {
+    "kappa": 0.907,
+    "percent_agreement": 0.9333,
+    "confusion_matrix_gold_rows_human_cols": {
+      "SUPPORTS": {
+        "SUPPORTS": 12,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 1,
+        "REFUTES": 11,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 0
+      },
+      "NOT_ENOUGH_INFO": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 10,
+        "HALT_DEFECT": 2
+      },
+      "HALT_DEFECT": {
+        "SUPPORTS": 0,
+        "REFUTES": 1,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 23
+      }
+    }
+  },
+  "halt_vs_nonhalt": {
+    "kappa": 0.8966,
+    "percent_agreement": 0.95,
+    "confusion_matrix_gold_rows_human_cols": {
+      "NON_HALT": {
+        "NON_HALT": 34,
+        "HALT_DEFECT": 2
+      },
+      "HALT_DEFECT": {
+        "NON_HALT": 1,
+        "HALT_DEFECT": 23
+      }
+    }
+  },
+  "exact_verdict_and_code_set_agreement_all": 0.9167,
+  "exact_defect_code_set_agreement_on_gold_halt": {
+    "n": 24,
+    "exact_matches": 22,
+    "rate": 0.9167
+  },
+  "per_defect_binary_all_items": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 0.88,
+      "percent_agreement": 0.9833,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 55
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 0.7826,
+      "percent_agreement": 0.9667,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "tn": 54
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    }
+  },
+  "per_defect_binary_on_gold_halt": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 0.8636,
+      "percent_agreement": 0.9583,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 19
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    }
+  },
+  "n_disagreements": 5,
+  "disagreements": [
+    {
+      "dc_id": "dc-v04d-014",
+      "item_id": "gold-v04-0147",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "A vs. G OR 1.21 (1.09\u20131.36) and 1.18 (1.07\u20131.30), raises RA risk; claim says decrease. Repeated headers are split wide headers, correct for both columns."
+    },
+    {
+      "dc_id": "dc-v04d-018",
+      "item_id": "gold-v04-0115",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_notes": "C/G palindromic, no anchor. rs904589 and alias also not on page; paper is X chromosome only, SNP is on chr1, so might be NOT_ENOUGH_INFO"
+    },
+    {
+      "dc_id": "dc-v04d-020",
+      "item_id": "gold-v04-0156",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION",
+        "VARIANT_IDENTITY_MISMATCH"
+      ],
+      "human_notes": "Risk genotype GG doesn't fit an A/T SNP on either strand. Also palindromic with no anchor, so AMBIGUOUS_ORIENTATION applies too. T1 compares severity, not infection risk."
+    },
+    {
+      "dc_id": "dc-v04d-033",
+      "item_id": "gold-v04-0015",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_notes": "A/T palindromic, no anchor. rs7794745 and aliases also not on page; only chr7 row (rs73689877) is over 100 Mb away, so might be NOT_ENOUGH_INFO."
+    },
+    {
+      "dc_id": "dc-v04d-055",
+      "item_id": "gold-v04-0297",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "ORs are odds of infection (P1), so T raises resistance and C lowers it. REFUTES if misread as odds of resistance. CIs too narrow for the p-values."
+    }
+  ]
+}

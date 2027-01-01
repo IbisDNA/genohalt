@@ -1,0 +1,159 @@
+{
+  "schema": "genohalt-v0.4-harvest",
+  "offline_only": false,
+  "verified_articles_total": 3224,
+  "verified_articles_v04_new": 2406,
+  "license_classes": {
+    "CC BY": 3176,
+    "CC0": 48
+  },
+  "by_pool": {
+    "cached_xml_promoted": 2378,
+    "effect_allele": 420,
+    "gwas_table": 100,
+    "anchored_pal": 84,
+    "provenance_primary": 64,
+    "cp1_gwas": 70,
+    "genetic_model_v04": 24,
+    "provenance_primary_v04": 4,
+    "cp1_provenance": 40,
+    "cp1_table_heavy": 40
+  },
+  "endpoint_extraction": {
+    "articles_with_endpoint": 2026,
+    "articles_total": 3224,
+    "yield_pct": 62.84,
+    "sources": {
+      "article_title": 1470,
+      "gwas_catalog": 334,
+      "table_caption": 222
+    },
+    "primary_families": {
+      "oncology_solid": 404,
+      "metabolic_endocrine": 295,
+      "autoimmune_inflammatory": 243,
+      "cardiovascular": 219,
+      "neurological": 126,
+      "gastrointestinal_hepatic": 117,
+      "ophthalmic": 90,
+      "infectious_immune": 87,
+      "hematologic": 69,
+      "psychiatric_behavioral": 68,
+      "anthropometric": 50,
+      "dermatologic": 47,
+      "renal_urological": 45,
+      "musculoskeletal": 45,
+      "respiratory": 43,
+      "dental_oral": 23,
+      "reproductive_obstetric": 18,
+      "otolaryngologic": 13,
+      "aging_longevity": 13,
+      "pharmacogenomic": 11
+    },
+    "distractor_bank_total": 948,
+    "distractor_bank_families": {
+      "aging_longevity": 8,
+      "anthropometric": 41,
+      "autoimmune_inflammatory": 80,
+      "cardiovascular": 104,
+      "dental_oral": 18,
+      "dermatologic": 35,
+      "gastrointestinal_hepatic": 57,
+      "hematologic": 37,
+      "infectious_immune": 82,
+      "metabolic_endocrine": 103,
+      "musculoskeletal": 30,
+      "neurological": 55,
+      "oncology_solid": 118,
+      "ophthalmic": 42,
+      "otolaryngologic": 12,
+      "pharmacogenomic": 9,
+      "psychiatric_behavioral": 45,
+      "renal_urological": 32,
+      "reproductive_obstetric": 14,
+      "respiratory": 26
+    }
+  },
+  "feature_articles": {
+    "has_genetic_model": 1269,
+    "has_specimen": 1362,
+    "has_prov_primary": 26,
+    "fresh_prov_primary_disjoint_v03_heldout": 12
+  },
+  "candidates": {
+    "total_or_rows": 24145,
+    "ea_hint_or_rows": 7667,
+    "ci_excludes_one_or_rows": 14481,
+    "clean_sr_eligible_with_endpoint_and_passport": 2334,
+    "clean_sr_pmcids_total": 332,
+    "clean_sr_pmcids_disjoint_v03_heldout": 243,
+    "clean_sr_pmcids_brand_new_disjoint_all_v03": 122,
+    "clean_pal_pmcids_brand_new_disjoint_all_v03": 31,
+    "fresh_clean_sr_rows_with_model": 33,
+    "fresh_clean_sr_rows_with_specimen": 3
+  },
+  "passports": {
+    "audited_total": 4683,
+    "audited_palindromic": 587,
+    "new_passports_built": 751,
+    "audit_stats": {
+      "single_alt_new_built": 331,
+      "multiallelic_audited": 475,
+      "built_dominant_gnomad": 420,
+      "rejected_ambiguous_multiallelic": 55,
+      "single_alt_absent_or_ac0": 4,
+      "quarantined_api_error": 155
+    }
+  },
+  "or_mismatch_quarantine": {
+    "checked": 3323,
+    "clean_count": 3278,
+    "quarantined_unique_rows": 33,
+    "quarantined_flags": 52,
+    "hard_math_defect_rows": 12,
+    "rule_counts": {
+      "allele_or_inversion_suspect": 25,
+      "risk_allele_major_protective_or": 27
+    },
+    "csv_path": "data/manifests/v0.4-or-mismatch-quarantine.csv"
+  },
+  "natural_triage": {
+    "total_flags": 8943,
+    "by_rule": {
+      "duplicate_headers": 2817,
+      "eaf_inversion_suspect": 1461,
+      "palindrome_unanchored": 1500,
+      "ci_log_asymmetry": 679,
+      "estimate_outside_ci": 515,
+      "nonpositive_ci_bound": 513,
+      "subgroup_sum_mismatch": 612,
+      "nonpositive_estimate": 370,
+      "wald_p_mismatch": 3,
+      "duplicate_control_rows": 26,
+      "nonpositive_or": 45,
+      "genotype_header_alphabet": 24,
+      "genotype_percent_mismatch": 352,
+      "pooled_outside_component_range": 5,
+      "count_exceeds_total": 4,
+      "nonpositive_se": 17
+    },
+    "fresh_pmcids_disjoint_v03_heldout_by_rule": {
+      "ci_log_asymmetry": 224,
+      "count_exceeds_total": 3,
+      "duplicate_control_rows": 15,
+      "duplicate_headers": 1743,
+      "eaf_inversion_suspect": 525,
+      "estimate_outside_ci": 194,
+      "genotype_header_alphabet": 18,
+      "genotype_percent_mismatch": 8,
+      "nonpositive_ci_bound": 83,
+      "nonpositive_estimate": 30,
+      "nonpositive_or": 15,
+      "nonpositive_se": 5,
+      "palindrome_unanchored": 765,
+      "pooled_outside_component_range": 5,
+      "subgroup_sum_mismatch": 69,
+      "wald_p_mismatch": 1
+    }
+  }
+}

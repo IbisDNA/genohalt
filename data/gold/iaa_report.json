@@ -1,0 +1,232 @@
+{
+  "n_key": 60,
+  "n_rated": 60,
+  "partial": false,
+  "verdict_4class": {
+    "kappa": 0.8618,
+    "percent_agreement": 0.9,
+    "confusion_matrix_gold_rows_human_cols": {
+      "SUPPORTS": {
+        "SUPPORTS": 11,
+        "REFUTES": 1,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 2,
+        "REFUTES": 10,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 0
+      },
+      "NOT_ENOUGH_INFO": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 11,
+        "HALT_DEFECT": 1
+      },
+      "HALT_DEFECT": {
+        "SUPPORTS": 0,
+        "REFUTES": 1,
+        "NOT_ENOUGH_INFO": 1,
+        "HALT_DEFECT": 22
+      }
+    }
+  },
+  "halt_vs_nonhalt": {
+    "kappa": 0.8951,
+    "percent_agreement": 0.95,
+    "confusion_matrix_gold_rows_human_cols": {
+      "NON_HALT": {
+        "NON_HALT": 35,
+        "HALT_DEFECT": 1
+      },
+      "HALT_DEFECT": {
+        "NON_HALT": 2,
+        "HALT_DEFECT": 22
+      }
+    }
+  },
+  "exact_verdict_and_code_set_agreement_all": 0.8833,
+  "exact_defect_code_set_agreement_on_gold_halt": {
+    "n": 24,
+    "exact_matches": 21,
+    "rate": 0.875
+  },
+  "per_defect_binary_all_items": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 0.88,
+      "percent_agreement": 0.9833,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 55
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 0.88,
+      "percent_agreement": 0.9833,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 55
+    }
+  },
+  "per_defect_binary_on_gold_halt": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 0.8636,
+      "percent_agreement": 0.9583,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "tn": 19
+    }
+  },
+  "n_disagreements": 7,
+  "disagreements": [
+    {
+      "dc_id": "dc-000",
+      "item_id": "gold-0016",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "OR is for minor allele T (recomputed from MAFs); C is risk allele. Table position is an older build."
+    },
+    {
+      "dc_id": "dc-003",
+      "item_id": "gold-0042",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION",
+        "DESIGN_CONFOUNDING"
+      ],
+      "human_notes": "Another \"reported phenotype\" placeholder."
+    },
+    {
+      "dc_id": "dc-024",
+      "item_id": "gold-0062",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "PROVENANCE_UNVERIFIED"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Corrigendum, but only a country label changed. T1 has genotype counts, no OR/CI/p for rs3775290. Would be PROVENANCE_UNVERIFIED if any corrigendum counts."
+    },
+    {
+      "dc_id": "dc-029",
+      "item_id": "gold-0003",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "AA+AG vs GG, OR 5.2 (3.0\u20139.0), so A raises risk and G lowers it. Effect allele blank in the first rs2229774 row. Duplicate header on a non-key column."
+    },
+    {
+      "dc_id": "dc-040",
+      "item_id": "gold-0055",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "OR 0.35 belongs to the rare allele, T (counts give about 0.36), so C raises risk; P1 agrees. P-values are missing the minus sign in the exponent"
+    },
+    {
+      "dc_id": "dc-043",
+      "item_id": "gold-0000",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_notes": "C/G palindromic, no anchor. rs7464710 and alias also not on page, so might be NOT_ENOUGH_INFO."
+    },
+    {
+      "dc_id": "dc-044",
+      "item_id": "gold-0058",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "OR 0.12 belongs to the rare allele, G (counts give about 0.12), so T raises risk. P-values are missing the minus sign in the exponent."
+    }
+  ]
+}

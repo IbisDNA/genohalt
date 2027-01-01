@@ -1,0 +1,37 @@
+{
+  "verified_articles": 818,
+  "license_classes": {
+    "CC BY": 812,
+    "CC0": 6
+  },
+  "by_pool": {
+    "effect_allele": 420,
+    "gwas_table": 100,
+    "anchored_pal": 84,
+    "provenance_primary": 64,
+    "cp1_gwas": 70,
+    "cp1_provenance": 40,
+    "cp1_table_heavy": 40
+  },
+  "provenance_primary_articles": 39,
+  "total_or_rows": 10216,
+  "ea_hint_or_rows": 6679,
+  "ci_excludes_one_or_rows": 5897,
+  "unique_candidate_rsids": 6106,
+  "passports_total": 1676,
+  "passports_palindromic": 208,
+  "triage_flags": 1147,
+  "triage_rules": {
+    "duplicate_headers": 251,
+    "ci_log_asymmetry": 161,
+    "palindrome_unanchored": 196,
+    "estimate_outside_ci": 98,
+    "nonpositive_ci_bound": 60,
+    "eaf_inversion_suspect": 207,
+    "nonpositive_estimate": 29,
+    "nonpositive_or": 18,
+    "subgroup_sum_mismatch": 123,
+    "genotype_header_alphabet": 3,
+    "duplicate_control_rows": 1
+  }
+}

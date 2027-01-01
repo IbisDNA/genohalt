@@ -1,0 +1,137 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "dataset": "train_v0.3.2",
+  "frozen_heldout": [
+    "data/val/val_v0.3.1.jsonl",
+    "data/gold/gold_v0.3.1.jsonl",
+    "data/smoke/smoke_v0.3.1.jsonl"
+  ],
+  "split_disjointness_vs_val_gold": {
+    "component_overlap": [],
+    "source_doc_overlap": [],
+    "rsid_overlap": []
+  },
+  "split_disjointness_vs_smoke": {
+    "component_overlap": [],
+    "source_doc_overlap": [],
+    "rsid_overlap": []
+  },
+  "template_fourgram_overlaps": [],
+  "n": 1530,
+  "class_counts": {
+    "HALT_DEFECT": 612,
+    "SUPPORTS": 306,
+    "REFUTES": 306,
+    "NOT_ENOUGH_INFO": 306
+  },
+  "defect_code_counts": {
+    "VARIANT_IDENTITY_MISMATCH": 102,
+    "TABLE_DEFECT": 102,
+    "DATA_INCONSISTENCY": 102,
+    "PROVENANCE_UNVERIFIED": 102,
+    "AMBIGUOUS_ORIENTATION": 102,
+    "DESIGN_CONFOUNDING": 102
+  },
+  "operators": {
+    "natural": 255,
+    "natural.retracted_or_corrigendum_primary": 2,
+    "natural.scope_mismatch": 306,
+    "natural.unanchored_palindrome": 102,
+    "train.aliased_rsid.v1": 102,
+    "train.cell_drift.v1": 102,
+    "train.direction_flip_text.v1": 306,
+    "train.erratum_replaced_table.v1": 25,
+    "train.grch38_forward_refalt_anchor.v1": 17,
+    "train.header_typo.v1": 26,
+    "train.missing_decisive_col.v1": 25,
+    "train.mixed_assay_sentence.v1": 102,
+    "train.plus_strand_refalt_anchor.v1": 17,
+    "train.preprint_caveat.v1": 25,
+    "train.repeated_col_label.v1": 26,
+    "train.retraction_banner.v1": 25,
+    "train.shifted_col_alignment.v1": 25,
+    "train.spdi_anchor.v1": 17,
+    "train.wrong_doi_header.v1": 25
+  },
+  "provenance_breakdown": {
+    "natural.retracted_or_corrigendum_primary": 2,
+    "train.erratum_replaced_table.v1": 25,
+    "train.preprint_caveat.v1": 25,
+    "train.retraction_banner.v1": 25,
+    "train.wrong_doi_header.v1": 25
+  },
+  "table_defect_breakdown": {
+    "train.header_typo.v1": 26,
+    "train.missing_decisive_col.v1": 25,
+    "train.repeated_col_label.v1": 26,
+    "train.shifted_col_alignment.v1": 25
+  },
+  "anchored_pal_sr_operators": {
+    "train.grch38_forward_refalt_anchor.v1": 37,
+    "train.plus_strand_refalt_anchor.v1": 35,
+    "train.spdi_anchor.v1": 30
+  },
+  "anchored_pal_unique_pairs": 62,
+  "anchored_pal_contrastive_reused": 40,
+  "palindromic_by_class": {
+    "SUPPORTS": "51/306",
+    "REFUTES": "51/306",
+    "NOT_ENOUGH_INFO": "51/306",
+    "HALT_DEFECT": "102/612"
+  },
+  "sr_claim_directions": {
+    "increase": 306,
+    "decrease": 306
+  },
+  "train_prose_slot_dist": {
+    "P1": 92,
+    "P2": 90,
+    "P3": 122
+  },
+  "max_prompt_chars": 14281,
+  "exports": {
+    "trl_rows": 1530,
+    "trl_sha256": "ffa6bb729b14e7369dc51714e582188ba92482cc9d1e9cd1e76efb3fcf9f9c40",
+    "trl_gitignored": true,
+    "trl_rebuild_cmd": "PYTHONPATH=src python3 -m genohalt.cp4_v032_builder --export-trl-only",
+    "sft_rows": 900,
+    "sft_dropped_len": 0,
+    "est_think_tokens": {
+      "min": 61,
+      "p50": 75,
+      "max": 137
+    },
+    "est_total_tokens": {
+      "min": 1823,
+      "p50": 2868,
+      "max": 5770
+    },
+    "submode_counts": {
+      "natural": 150,
+      "natural.retracted_or_corrigendum_primary": 2,
+      "natural.scope_mismatch": 180,
+      "natural.unanchored_palindrome": 60,
+      "train.aliased_rsid.v1": 60,
+      "train.cell_drift.v1": 60,
+      "train.direction_flip_text.v1": 150,
+      "train.erratum_replaced_table.v1": 15,
+      "train.grch38_forward_refalt_anchor.v1": 20,
+      "train.header_typo.v1": 15,
+      "train.missing_decisive_col.v1": 15,
+      "train.mixed_assay_sentence.v1": 60,
+      "train.plus_strand_refalt_anchor.v1": 20,
+      "train.preprint_caveat.v1": 15,
+      "train.repeated_col_label.v1": 15,
+      "train.retraction_banner.v1": 14,
+      "train.shifted_col_alignment.v1": 15,
+      "train.spdi_anchor.v1": 20,
+      "train.wrong_doi_header.v1": 14
+    }
+  },
+  "verified_a1_footnote_pmcids": [
+    "PMC10033677",
+    "PMC10647220",
+    "PMC11184693",
+    "PMC11884146"
+  ]
+}

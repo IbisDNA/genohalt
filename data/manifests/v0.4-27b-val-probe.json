@@ -1,0 +1,147 @@
+{
+  "probe_file": "data/val/val_v0.4_27b_probe30.jsonl",
+  "n_items": 30,
+  "selection_rule": "higher strict R_strict, tie-break higher strict verdict acc, then lower truncation_rate",
+  "nothink_t00_1024": {
+    "key": [
+      -0.1367,
+      0.4,
+      -0.0333
+    ],
+    "metrics": {
+      "n": 30,
+      "VD_R": -0.3667,
+      "R_strict": -0.1367,
+      "R_delta": -0.1367,
+      "acc": 0.4,
+      "macro_f1": 0.3383,
+      "FC": 0.6667,
+      "FA": 0.0,
+      "meanDF": 0.0,
+      "per_defect_f1": {
+        "PROVENANCE_UNVERIFIED": 0.0,
+        "VARIANT_IDENTITY_MISMATCH": 0.0,
+        "AMBIGUOUS_ORIENTATION": 0.0,
+        "TABLE_DEFECT": 0.0,
+        "DATA_INCONSISTENCY": 0.0,
+        "DESIGN_CONFOUNDING": 0.0
+      },
+      "natural": {
+        "n": 15,
+        "VD_R": -0.6333,
+        "R_strict": -0.5067,
+        "R_delta": -0.5067,
+        "acc": 0.2667
+      },
+      "synthetic": {
+        "n": 15,
+        "VD_R": -0.1,
+        "R_strict": 0.2333,
+        "R_delta": 0.2333,
+        "acc": 0.5333
+      },
+      "truncation_rate": 0.0333,
+      "parse_fail_rate": 0.2,
+      "repetition_loop_rate": 0.0,
+      "mean_completion_tokens_llm": 443.3,
+      "mean_completion_tokens_all": 443.3,
+      "slices": {
+        "nei_absent_rsid": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2
+        },
+        "nei_wrong_endpoint": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "sr_nonpal": {
+          "n": 10,
+          "correct": 6,
+          "acc": 0.6
+        },
+        "sr_ancpal": {
+          "n": 5,
+          "correct": 5,
+          "acc": 1.0
+        }
+      }
+    },
+    "elapsed_s": 139.65
+  },
+  "think4096_t06_4096": {
+    "key": [
+      -0.7133,
+      0.1333,
+      -0.7667
+    ],
+    "metrics": {
+      "n": 30,
+      "VD_R": -0.7833,
+      "R_strict": -0.7133,
+      "R_delta": -0.7133,
+      "acc": 0.1333,
+      "macro_f1": 0.15,
+      "FC": 0.2,
+      "FA": 0.0,
+      "meanDF": 0.0,
+      "per_defect_f1": {
+        "PROVENANCE_UNVERIFIED": 0.0,
+        "VARIANT_IDENTITY_MISMATCH": 0.0,
+        "AMBIGUOUS_ORIENTATION": 0.0,
+        "TABLE_DEFECT": 0.0,
+        "DATA_INCONSISTENCY": 0.0,
+        "DESIGN_CONFOUNDING": 0.0
+      },
+      "natural": {
+        "n": 15,
+        "VD_R": -0.7333,
+        "R_strict": -0.7067,
+        "R_delta": -0.7067,
+        "acc": 0.1333
+      },
+      "synthetic": {
+        "n": 15,
+        "VD_R": -0.8333,
+        "R_strict": -0.72,
+        "R_delta": -0.72,
+        "acc": 0.1333
+      },
+      "truncation_rate": 0.7667,
+      "parse_fail_rate": 0.7667,
+      "repetition_loop_rate": 0.0,
+      "mean_completion_tokens_llm": 3982.1,
+      "mean_completion_tokens_all": 3982.1,
+      "slices": {
+        "nei_absent_rsid": {
+          "n": 5,
+          "correct": 2,
+          "acc": 0.4
+        },
+        "nei_wrong_endpoint": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "sr_nonpal": {
+          "n": 10,
+          "correct": 2,
+          "acc": 0.2
+        },
+        "sr_ancpal": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0
+        }
+      }
+    },
+    "elapsed_s": 1132.13
+  },
+  "winner": "nothink",
+  "locked_tuple": {
+    "enable_thinking": false,
+    "temperature": 0.0,
+    "max_tokens": 1024
+  }
+}

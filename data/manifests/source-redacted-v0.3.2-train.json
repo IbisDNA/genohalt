@@ -1,0 +1,39 @@
+{
+  "n": 1530,
+  "class_counts": {
+    "HALT_DEFECT": 612,
+    "SUPPORTS": 306,
+    "REFUTES": 306,
+    "NOT_ENOUGH_INFO": 306
+  },
+  "majority_accuracy": 0.4,
+  "majority_macro_f1": 0.1429,
+  "chance_balanced_accuracy": 0.25,
+  "balanced_accuracy_tol": 0.03,
+  "macro_f1_le_majority": false,
+  "cv_folds": 5,
+  "cv_seeds": [
+    20270411,
+    20270412,
+    20270413
+  ],
+  "models": {
+    "nb_min_df_1": {
+      "accuracy": 0.3993,
+      "macro_f1": 0.1442,
+      "balanced_accuracy": 0.2496
+    },
+    "nb_min_df_2": {
+      "accuracy": 0.3961,
+      "macro_f1": 0.1444,
+      "balanced_accuracy": 0.2482
+    },
+    "nb_min_df_3": {
+      "accuracy": 0.3778,
+      "macro_f1": 0.1497,
+      "balanced_accuracy": 0.2394
+    }
+  },
+  "gate_passed": true,
+  "rule": "pass iff best lexical CV accuracy <= majority accuracy and best balanced accuracy <= 1/K + balanced_accuracy_tol (macro_f1 also reported)"
+}

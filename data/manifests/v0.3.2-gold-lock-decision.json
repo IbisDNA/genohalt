@@ -1,0 +1,71 @@
+{
+  "eval_file": "data/val/val_v0.3.1.jsonl",
+  "n_items": 150,
+  "prereg_doc": "docs/gold-preregistration-v0.3.2.md",
+  "checks": {
+    "all_three_clean_format_at_t0": true,
+    "bf16_t0_ge_t06_reward_and_le_fc": true,
+    "q8_0_t0_ge_t06_reward_and_le_fc": false,
+    "q6_k_t0_ge_t06_reward_and_le_fc": false,
+    "primary_candidate_at_t0": "Q6_K",
+    "primary_candidate_t0_passes_step_b": false
+  },
+  "locked_temperature": 0.6,
+  "locked_primary_gguf": "Q8_0",
+  "locked_gold_models": [
+    "BF16",
+    "Q8_0",
+    "Q6_K"
+  ],
+  "metrics_snapshot": {
+    "bf16_t06": {
+      "R": 1.1618,
+      "FC": 0.1444,
+      "FA": 0.0889,
+      "acc": 0.78,
+      "F1": 0.7845,
+      "meanDF": 0.7359
+    },
+    "bf16_t0": {
+      "R": 1.2289,
+      "FC": 0.1444,
+      "FA": 0.0889,
+      "acc": 0.8133,
+      "F1": 0.8183,
+      "meanDF": 0.7475
+    },
+    "q8_0_t06": {
+      "R": 1.106,
+      "FC": 0.1,
+      "FA": 0.1889,
+      "acc": 0.7667,
+      "F1": 0.7706,
+      "meanDF": 0.7243
+    },
+    "q8_0_t0": {
+      "R": 1.1496,
+      "FC": 0.1889,
+      "FA": 0.0778,
+      "acc": 0.7933,
+      "F1": 0.8034,
+      "meanDF": 0.7253
+    },
+    "q6_k_t06": {
+      "R": 1.0998,
+      "FC": 0.1556,
+      "FA": 0.1556,
+      "acc": 0.76,
+      "F1": 0.7687,
+      "meanDF": 0.7073
+    },
+    "q6_k_t0": {
+      "R": 1.1711,
+      "FC": 0.1667,
+      "FA": 0.0778,
+      "acc": 0.7933,
+      "F1": 0.8012,
+      "meanDF": 0.6869
+    }
+  },
+  "q8_0_six_numeric_slips_resolved_at_t0": "6/6"
+}

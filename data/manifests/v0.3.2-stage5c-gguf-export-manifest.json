@@ -1,0 +1,44 @@
+{
+  "stage": "5C_export_gguf",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "merged_sft_base": "/tmp/sft_v032_merged_16bit",
+  "sft_adapter": "runs/cp5_v032/sft_qwen35_4b/epoch-2",
+  "grpo_adapter": "runs/cp5_v032/grpo_qwen35_4b/hf_ckpts/checkpoint-75",
+  "lineage_note": "Unsloth named exported GGUFs after the merged SFT base directory (sft_v032_merged_16bit.*), but these weights include the merged Stage 5B GRPO checkpoint-75 adapter. Renamed locally to genohalt-v0.3.2-grpo-s75.*.gguf.",
+  "git_commit_at_run": "8bc0451abc70629bfa07374f3fb872b8cc788df7",
+  "train_tag": "v0.3.2-train-enriched",
+  "frozen_eval_tag": "v0.3.1-cp4-frozen",
+  "llama_cpp_prebuilt": "b13729 (commit e555b548a, linux-x64-cuda13)",
+  "requested_quants": [
+    "q8_0",
+    "q6_k",
+    "q4_k_m"
+  ],
+  "removed_mmproj_files": [],
+  "text_only_ggufs": [
+    {
+      "quant": "Q8_0",
+      "filename": "genohalt-v0.3.2-grpo-s75.Q8_0.gguf",
+      "original_unsloth_filename": "sft_v032_merged_16bit.Q8_0.gguf",
+      "bytes": 4610584896,
+      "sha256": "fea465a944fa1a5031ca7060d0e43ed17a97e5adf3632d89a9b37470bea653c7",
+      "sha256_verified_remote_eq_local": true
+    },
+    {
+      "quant": "Q6_K",
+      "filename": "genohalt-v0.3.2-grpo-s75.Q6_K.gguf",
+      "original_unsloth_filename": "sft_v032_merged_16bit.Q6_K.gguf",
+      "bytes": 3563032896,
+      "sha256": "2a10eb09b17d405667025b4f25e6427a7569887e1847ab041a2d973d42ef423b",
+      "sha256_verified_remote_eq_local": true
+    },
+    {
+      "quant": "Q4_K_M",
+      "filename": "genohalt-v0.3.2-grpo-s75.Q4_K_M.gguf",
+      "original_unsloth_filename": "sft_v032_merged_16bit.Q4_K_M.gguf",
+      "bytes": 2815891776,
+      "sha256": "98daa2b2ad8bdffb8a64b506c4474e6761d97bb70a0f94f639cbbba4880314b7",
+      "sha256_verified_remote_eq_local": true
+    }
+  ]
+}

@@ -1,0 +1,3913 @@
+{
+  "eval_file": "data/gold/gold_v0.4.jsonl",
+  "gold_sha256": "ca9255e06b4fda8c8b7c5d19eadf4ce634d8b9d76a44f766b27dac0752ba5478",
+  "n_items": 300,
+  "prereg_commit": "0ff179c",
+  "rng_seed": 20270411,
+  "bootstrap_resamples": 10000,
+  "locked_gguf_sha256": {
+    "v04_q6k": "1e0954118d1ffdb3515b625451e949bde1f2229366b49d50a164345f72da4872",
+    "v04_q80": "5f8a3a5168e43eb4d0937e51add38bcbd2d46902c69089c72f262e18405a55f5",
+    "v032_q80": "fea465a944fa1a5031ca7060d0e43ed17a97e5adf3632d89a9b37470bea653c7"
+  },
+  "deterministic_gates_standalone": {
+    "n": 300,
+    "FA": 0.0,
+    "meanDF": 0.8198,
+    "per_defect": {
+      "PROVENANCE_UNVERIFIED": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "VARIANT_IDENTITY_MISMATCH": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 3,
+        "P": 1.0,
+        "R": 0.85,
+        "F1": 0.9189
+      },
+      "AMBIGUOUS_ORIENTATION": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "TABLE_DEFECT": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "DATA_INCONSISTENCY": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "DESIGN_CONFOUNDING": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0
+      }
+    },
+    "step3_absent_on_absent_rsid": 30,
+    "step3_or_halt_fp_on_wrong_endpoint": 0,
+    "step3_or_halt_fp_on_clean_sr": 0,
+    "operator_slices": {
+      "heldout.arm_pooling_sentence.v1": {
+        "n": 20,
+        "verdict_correct": 0,
+        "exact_match": 0,
+        "acc": 0.0
+      },
+      "heldout.corrigendum_title.v1": {
+        "n": 6,
+        "verdict_correct": 6,
+        "exact_match": 6,
+        "acc": 1.0
+      },
+      "heldout.direction_flip.v1": {
+        "n": 60,
+        "verdict_correct": 0,
+        "exact_match": 0,
+        "acc": 0.0
+      },
+      "heldout.estimate_outside_ci.v1": {
+        "n": 7,
+        "verdict_correct": 7,
+        "exact_match": 7,
+        "acc": 1.0
+      },
+      "heldout.expected_id_mismatch.v1": {
+        "n": 6,
+        "verdict_correct": 6,
+        "exact_match": 6,
+        "acc": 1.0
+      },
+      "heldout.header_duplicate.v1": {
+        "n": 5,
+        "verdict_correct": 5,
+        "exact_match": 5,
+        "acc": 1.0
+      },
+      "heldout.missing_decisive_col.v1": {
+        "n": 5,
+        "verdict_correct": 5,
+        "exact_match": 5,
+        "acc": 1.0
+      },
+      "heldout.nonpositive_se.v1": {
+        "n": 6,
+        "verdict_correct": 6,
+        "exact_match": 6,
+        "acc": 1.0
+      },
+      "heldout.rsid_relabel.v1": {
+        "n": 3,
+        "verdict_correct": 0,
+        "exact_match": 0,
+        "acc": 0.0
+      },
+      "heldout.rsid_relabel_real_dbsnp.v1": {
+        "n": 10,
+        "verdict_correct": 10,
+        "exact_match": 10,
+        "acc": 1.0
+      },
+      "heldout.shifted_col.v1": {
+        "n": 4,
+        "verdict_correct": 4,
+        "exact_match": 4,
+        "acc": 1.0
+      },
+      "heldout.subgroup_sum_mismatch.v1": {
+        "n": 6,
+        "verdict_correct": 6,
+        "exact_match": 6,
+        "acc": 1.0
+      },
+      "heldout.sv_conflation.v1": {
+        "n": 5,
+        "verdict_correct": 5,
+        "exact_match": 5,
+        "acc": 1.0
+      },
+      "heldout.thesis_cover.v1": {
+        "n": 7,
+        "verdict_correct": 7,
+        "exact_match": 7,
+        "acc": 1.0
+      },
+      "heldout.wrong_alt_allele.v1": {
+        "n": 2,
+        "verdict_correct": 2,
+        "exact_match": 2,
+        "acc": 1.0
+      },
+      "natural": {
+        "n": 60,
+        "verdict_correct": 0,
+        "exact_match": 0,
+        "acc": 0.0
+      },
+      "natural.duplicate_header": {
+        "n": 6,
+        "verdict_correct": 6,
+        "exact_match": 6,
+        "acc": 1.0
+      },
+      "natural.estimate_outside_ci": {
+        "n": 1,
+        "verdict_correct": 1,
+        "exact_match": 1,
+        "acc": 1.0
+      },
+      "natural.retracted_or_corrigendum_primary": {
+        "n": 1,
+        "verdict_correct": 1,
+        "exact_match": 1,
+        "acc": 1.0
+      },
+      "natural.scope_mismatch.absent_rsid": {
+        "n": 30,
+        "verdict_correct": 30,
+        "exact_match": 30,
+        "acc": 1.0
+      },
+      "natural.scope_mismatch.wrong_endpoint": {
+        "n": 30,
+        "verdict_correct": 0,
+        "exact_match": 0,
+        "acc": 0.0
+      },
+      "natural.unanchored_palindrome": {
+        "n": 20,
+        "verdict_correct": 20,
+        "exact_match": 20,
+        "acc": 1.0
+      }
+    },
+    "n_hard_fired": 97,
+    "n_absent_fired": 30
+  },
+  "models": {
+    "v04_q6k_hyb": {
+      "label": "GenoHalt v0.4 s150 Q6_K hyb (T=0.0)",
+      "stem": "gold_v04_q6_k_hyb_t00",
+      "elapsed_s": 419.64,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 201,
+        "requery_calls": 2,
+        "requery_resolved": 2,
+        "requery_correct": 2,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 285.7
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 1.055,
+        "R_strict": 1.4389,
+        "R_delta": 1.4389,
+        "acc": 0.93,
+        "macro_f1": 0.9133,
+        "FC": 0.0056,
+        "FA": 0.0056,
+        "meanDF": 0.9878,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.9744,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.9524
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.902,
+          "R_strict": 1.2748,
+          "R_delta": 1.2748,
+          "acc": 0.9054
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 1.2039,
+          "R_strict": 1.5987,
+          "R_delta": 1.5987,
+          "acc": 0.9539
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 285.9,
+        "mean_completion_tokens_all": 193.4,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 19,
+            "fp": 0,
+            "fn": 1,
+            "P": 1.0,
+            "R": 0.95,
+            "F1": 0.9744
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 2,
+            "fn": 0,
+            "P": 0.9091,
+            "R": 1.0,
+            "F1": 0.9524
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 53,
+            "exact_match": 53,
+            "acc": 0.8833
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 3,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 29,
+            "exact_match": 29,
+            "acc": 0.9667
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.93,
+          "len_macro_f1": 0.9133,
+          "len_FC": 0.0056,
+          "len_FA": 0.0056,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 29,
+            "acc": 0.9667
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 81,
+            "acc": 0.81
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 92,
+            "acc": 1.0
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 179,
+            "acc": 0.895
+          }
+        },
+        "sr_error_counts": {
+          "total": 20,
+          "sup_ref_swap": 19,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 1,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": [
+          "gold-v04-0010"
+        ]
+      }
+    },
+    "v04_q6k_std": {
+      "label": "GenoHalt v0.4 s150 Q6_K std (T=0.0)",
+      "stem": "gold_v04_q6_k_std_t00",
+      "elapsed_s": 618.8,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 282.5
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.555,
+        "R_strict": 1.0316,
+        "R_delta": 1.0316,
+        "acc": 0.75,
+        "macro_f1": 0.7547,
+        "FC": 0.2111,
+        "FA": 0.0222,
+        "meanDF": 0.5529,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.4,
+          "VARIANT_IDENTITY_MISMATCH": 0.25,
+          "AMBIGUOUS_ORIENTATION": 0.9231,
+          "TABLE_DEFECT": 0.4667,
+          "DATA_INCONSISTENCY": 0.4444,
+          "DESIGN_CONFOUNDING": 0.8333
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.8277,
+          "R_strict": 1.3248,
+          "R_delta": 1.3248,
+          "acc": 0.8784
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.2895,
+          "R_strict": 0.7461,
+          "R_delta": 0.7461,
+          "acc": 0.625
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 286.1,
+        "mean_completion_tokens_all": 286.1,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 15,
+            "P": 1.0,
+            "R": 0.25,
+            "F1": 0.4
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 17,
+            "P": 0.75,
+            "R": 0.15,
+            "F1": 0.25
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 18,
+            "fp": 1,
+            "fn": 2,
+            "P": 0.9474,
+            "R": 0.9,
+            "F1": 0.9231
+          },
+          "TABLE_DEFECT": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 13,
+            "P": 0.7,
+            "R": 0.35,
+            "F1": 0.4667
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 14,
+            "P": 0.8571,
+            "R": 0.3,
+            "F1": 0.4444
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 8,
+            "fn": 0,
+            "P": 0.7143,
+            "R": 1.0,
+            "F1": 0.8333
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 51,
+            "exact_match": 51,
+            "acc": 0.85
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.5714
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.8
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 1,
+            "exact_match": 0,
+            "acc": 0.2
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.3333
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 3,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.1
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 0,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.5714
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 4,
+            "exact_match": 3,
+            "acc": 0.6667
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 29,
+            "exact_match": 29,
+            "acc": 0.9667
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 29,
+            "exact_match": 29,
+            "acc": 0.9667
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 18,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.75,
+          "len_macro_f1": 0.7547,
+          "len_FC": 0.2111,
+          "len_FA": 0.0222,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 29,
+            "acc": 0.9667
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 29,
+            "acc": 0.9667
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 79,
+            "acc": 0.79
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 25,
+            "acc": 0.8929
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 44,
+            "acc": 0.4783
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 176,
+            "acc": 0.88
+          }
+        },
+        "sr_error_counts": {
+          "total": 22,
+          "sup_ref_swap": 19,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 3,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": [
+          "gold-v04-0010"
+        ]
+      }
+    },
+    "v04_q80_hyb": {
+      "label": "GenoHalt v0.4 s150 Q8_0 hyb (T=0.0)",
+      "stem": "gold_v04_q8_0_hyb_t00",
+      "elapsed_s": 462.65,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 198,
+        "requery_calls": 5,
+        "requery_resolved": 5,
+        "requery_correct": 5,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 285.8
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 1.055,
+        "R_strict": 1.4326,
+        "R_delta": 1.4326,
+        "acc": 0.93,
+        "macro_f1": 0.9131,
+        "FC": 0.0,
+        "FA": 0.0056,
+        "meanDF": 0.9796,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.9474,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.9302
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.9189,
+          "R_strict": 1.2883,
+          "R_delta": 1.2883,
+          "acc": 0.9122
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 1.1875,
+          "R_strict": 1.573,
+          "R_delta": 1.573,
+          "acc": 0.9474
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 289.9,
+        "mean_completion_tokens_all": 196.2,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "P": 1.0,
+            "R": 0.9,
+            "F1": 0.9474
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 3,
+            "fn": 0,
+            "P": 0.8696,
+            "R": 1.0,
+            "F1": 0.9302
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 52,
+            "exact_match": 52,
+            "acc": 0.8667
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 3,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.93,
+          "len_macro_f1": 0.9131,
+          "len_FC": 0.0,
+          "len_FA": 0.0056,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 80,
+            "acc": 0.8
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 92,
+            "acc": 1.0
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 179,
+            "acc": 0.895
+          }
+        },
+        "sr_error_counts": {
+          "total": 21,
+          "sup_ref_swap": 20,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 1,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": [
+          "gold-v04-0010"
+        ]
+      }
+    },
+    "v04_q80_std": {
+      "label": "GenoHalt v0.4 s150 Q8_0 std (T=0.0)",
+      "stem": "gold_v04_q8_0_std_t00",
+      "elapsed_s": 672.01,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 283.4
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.5717,
+        "R_strict": 1.0442,
+        "R_delta": 1.0442,
+        "acc": 0.7567,
+        "macro_f1": 0.7618,
+        "FC": 0.2056,
+        "FA": 0.0278,
+        "meanDF": 0.5587,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.3846,
+          "VARIANT_IDENTITY_MISMATCH": 0.24,
+          "AMBIGUOUS_ORIENTATION": 0.9756,
+          "TABLE_DEFECT": 0.5161,
+          "DATA_INCONSISTENCY": 0.3846,
+          "DESIGN_CONFOUNDING": 0.8511
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.8412,
+          "R_strict": 1.3322,
+          "R_delta": 1.3322,
+          "acc": 0.8784
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.3092,
+          "R_strict": 0.7638,
+          "R_delta": 0.7638,
+          "acc": 0.6382
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 286.9,
+        "mean_completion_tokens_all": 286.9,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 15,
+            "P": 0.8333,
+            "R": 0.25,
+            "F1": 0.3846
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 17,
+            "P": 0.6,
+            "R": 0.15,
+            "F1": 0.24
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 0,
+            "P": 0.9524,
+            "R": 1.0,
+            "F1": 0.9756
+          },
+          "TABLE_DEFECT": {
+            "tp": 8,
+            "fp": 3,
+            "fn": 12,
+            "P": 0.7273,
+            "R": 0.4,
+            "F1": 0.5161
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 15,
+            "P": 0.8333,
+            "R": 0.25,
+            "F1": 0.3846
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 7,
+            "fn": 0,
+            "P": 0.7407,
+            "R": 1.0,
+            "F1": 0.8511
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 51,
+            "exact_match": 51,
+            "acc": 0.85
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 0.7143
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.8
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 2,
+            "exact_match": 1,
+            "acc": 0.4
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 3,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.2
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 1,
+            "exact_match": 0,
+            "acc": 0.25
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 0,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.5714
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 4,
+            "exact_match": 3,
+            "acc": 0.6667
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 28,
+            "exact_match": 28,
+            "acc": 0.9333
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.7567,
+          "len_macro_f1": 0.7618,
+          "len_FC": 0.2056,
+          "len_FA": 0.0278,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 28,
+            "acc": 0.9333
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 79,
+            "acc": 0.79
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 25,
+            "acc": 0.8929
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 46,
+            "acc": 0.5
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 176,
+            "acc": 0.88
+          }
+        },
+        "sr_error_counts": {
+          "total": 22,
+          "sup_ref_swap": 19,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 3,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": [
+          "gold-v04-0010"
+        ]
+      }
+    },
+    "v04_bf16_hyb": {
+      "label": "GenoHalt v0.4 s150 BF16 hyb (T=0.0)",
+      "stem": "gold_v04_bf16_hyb_t00",
+      "elapsed_s": 44.42,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 199,
+        "requery_calls": 4,
+        "requery_resolved": 4,
+        "requery_correct": 4,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 287.2
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 1.0633,
+        "R_strict": 1.4442,
+        "R_delta": 1.4442,
+        "acc": 0.9333,
+        "macro_f1": 0.9165,
+        "FC": 0.0,
+        "FA": 0.0,
+        "meanDF": 0.9833,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.9474,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.9524
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.9189,
+          "R_strict": 1.293,
+          "R_delta": 1.293,
+          "acc": 0.9122
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 1.2039,
+          "R_strict": 1.5914,
+          "R_delta": 1.5914,
+          "acc": 0.9539
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 289.2,
+        "mean_completion_tokens_all": 195.7,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "P": 1.0,
+            "R": 0.9,
+            "F1": 0.9474
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 2,
+            "fn": 0,
+            "P": 0.9091,
+            "R": 1.0,
+            "F1": 0.9524
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 53,
+            "exact_match": 53,
+            "acc": 0.8833
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 3,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.9333,
+          "len_macro_f1": 0.9165,
+          "len_FC": 0.0,
+          "len_FA": 0.0,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 81,
+            "acc": 0.81
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 92,
+            "acc": 1.0
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 180,
+            "acc": 0.9
+          }
+        },
+        "sr_error_counts": {
+          "total": 20,
+          "sup_ref_swap": 20,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "v04_bf16_std": {
+      "label": "GenoHalt v0.4 s150 BF16 std (T=0.0)",
+      "stem": "gold_v04_bf16_std_t00",
+      "elapsed_s": 88.64,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 284.5
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.5317,
+        "R_strict": 1.0069,
+        "R_delta": 1.0069,
+        "acc": 0.7433,
+        "macro_f1": 0.7501,
+        "FC": 0.2333,
+        "FA": 0.0222,
+        "meanDF": 0.5376,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.3846,
+          "VARIANT_IDENTITY_MISMATCH": 0.24,
+          "AMBIGUOUS_ORIENTATION": 0.9756,
+          "TABLE_DEFECT": 0.4286,
+          "DATA_INCONSISTENCY": 0.3077,
+          "DESIGN_CONFOUNDING": 0.8889
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.8412,
+          "R_strict": 1.343,
+          "R_delta": 1.343,
+          "acc": 0.8784
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.2303,
+          "R_strict": 0.6796,
+          "R_delta": 0.6796,
+          "acc": 0.6118
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 286.9,
+        "mean_completion_tokens_all": 286.9,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 15,
+            "P": 0.8333,
+            "R": 0.25,
+            "F1": 0.3846
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 17,
+            "P": 0.6,
+            "R": 0.15,
+            "F1": 0.24
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 1,
+            "fn": 0,
+            "P": 0.9524,
+            "R": 1.0,
+            "F1": 0.9756
+          },
+          "TABLE_DEFECT": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 14,
+            "P": 0.75,
+            "R": 0.3,
+            "F1": 0.4286
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 16,
+            "P": 0.6667,
+            "R": 0.2,
+            "F1": 0.3077
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 20,
+            "fp": 5,
+            "fn": 0,
+            "P": 0.8,
+            "R": 1.0,
+            "F1": 0.8889
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 51,
+            "exact_match": 51,
+            "acc": 0.85
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.5714
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 3,
+            "exact_match": 3,
+            "acc": 0.6
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 2,
+            "exact_match": 0,
+            "acc": 0.4
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 2,
+            "exact_match": 1,
+            "acc": 0.6667
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.2
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 0,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.5714
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 47,
+            "exact_match": 47,
+            "acc": 0.7833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 4,
+            "exact_match": 3,
+            "acc": 0.6667
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 28,
+            "exact_match": 28,
+            "acc": 0.9333
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.7433,
+          "len_macro_f1": 0.7501,
+          "len_FC": 0.2333,
+          "len_FA": 0.0222,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 28,
+            "acc": 0.9333
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 79,
+            "acc": 0.79
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 19,
+            "acc": 0.95
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 25,
+            "acc": 0.8929
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 42,
+            "acc": 0.4565
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 176,
+            "acc": 0.88
+          }
+        },
+        "sr_error_counts": {
+          "total": 22,
+          "sup_ref_swap": 20,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 1,
+          "to_nei": 0,
+          "to_halt": 2,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "base4b_hyb": {
+      "label": "Gates 1-4 + Qwen3.5-4B BF16 (tk=F, T=0.0, 1024)",
+      "stem": "gold_base4b_hyb_nothink_t00",
+      "elapsed_s": 74.35,
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "enable_thinking": false,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 203,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 0.0
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.0233,
+        "R_strict": 0.0431,
+        "R_delta": 0.0431,
+        "acc": 0.4467,
+        "macro_f1": 0.3802,
+        "FC": 0.1056,
+        "FA": 0.0,
+        "meanDF": 0.8198,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.9189,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.0
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": -0.0709,
+          "R_strict": 0.036,
+          "R_delta": 0.036,
+          "acc": 0.4324
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.1151,
+          "R_strict": 0.05,
+          "R_delta": 0.05,
+          "acc": 0.4605
+        },
+        "truncation_rate": 0.04,
+        "parse_fail_rate": 0.3733,
+        "repetition_loop_rate": 0.04,
+        "mean_completion_tokens_llm": 524.0,
+        "mean_completion_tokens_all": 354.6,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 17,
+            "fp": 0,
+            "fn": 3,
+            "P": 1.0,
+            "R": 0.85,
+            "F1": 0.9189
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.0167
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 32,
+            "exact_match": 32,
+            "acc": 0.5333
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.1333
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.5167,
+          "len_macro_f1": 0.4395,
+          "len_FC": 0.4,
+          "len_FA": 0.0,
+          "n_fallback_triggered": 94,
+          "parse_fail_breakdown": {
+            "paper_allele_outside_passport": 1,
+            "defect_codes_nonempty_without_halt": 92,
+            "invalid_json": 5,
+            "truncated": 12,
+            "invalid_defect_codes": 1,
+            "unclosed_think_block": 1
+          }
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 4,
+            "acc": 0.1333
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 28,
+            "acc": 0.28
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 5,
+            "acc": 0.25
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 69,
+            "acc": 0.75
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 37,
+            "acc": 0.185
+          }
+        },
+        "sr_error_counts": {
+          "total": 87,
+          "sup_ref_swap": 35,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 9,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 52
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "base4b_std": {
+      "label": "Qwen3.5-4B BF16 std (tk=F, T=0.0, 1024)",
+      "stem": "gold_base4b_std_nothink_t00",
+      "elapsed_s": 134.37,
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "enable_thinking": false,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 0.0
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": -0.84,
+        "R_strict": -0.8172,
+        "R_delta": -0.8172,
+        "acc": 0.12,
+        "macro_f1": 0.1405,
+        "FC": 0.2667,
+        "FA": 0.0,
+        "meanDF": 0.0,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.0,
+          "AMBIGUOUS_ORIENTATION": 0.0,
+          "TABLE_DEFECT": 0.0,
+          "DATA_INCONSISTENCY": 0.0,
+          "DESIGN_CONFOUNDING": 0.0
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": -0.6115,
+          "R_strict": -0.5126,
+          "R_delta": -0.5126,
+          "acc": 0.2297
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": -1.0625,
+          "R_strict": -1.1138,
+          "R_delta": -1.1138,
+          "acc": 0.0132
+        },
+        "truncation_rate": 0.06,
+        "parse_fail_rate": 0.6033,
+        "repetition_loop_rate": 0.0667,
+        "mean_completion_tokens_llm": 529.0,
+        "mean_completion_tokens_all": 529.0,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.0333
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 0.5
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.1333
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.1933,
+          "len_macro_f1": 0.1802,
+          "len_FC": 0.8722,
+          "len_FA": 0.0,
+          "n_fallback_triggered": 153,
+          "parse_fail_breakdown": {
+            "defect_codes_nonempty_without_halt": 148,
+            "paper_allele_outside_passport": 2,
+            "truncated": 18,
+            "invalid_json": 10,
+            "invalid_defect_codes": 2,
+            "unclosed_think_block": 1
+          }
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 4,
+            "acc": 0.1333
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 27,
+            "acc": 0.27
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 5,
+            "acc": 0.25
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 36,
+            "acc": 0.18
+          }
+        },
+        "sr_error_counts": {
+          "total": 88,
+          "sup_ref_swap": 35,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 9,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 53
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "base27b_hyb": {
+      "label": "Gates 1-4 + Qwen3.5-27B BF16 (tk=F, T=0.0, 1024)",
+      "stem": "gold_base27b_hyb_nothink_t00",
+      "elapsed_s": 983.72,
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "enable_thinking": false,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 203,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 0.0
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.3317,
+        "R_strict": 0.5243,
+        "R_delta": 0.5243,
+        "acc": 0.6333,
+        "macro_f1": 0.6089,
+        "FC": 0.3278,
+        "FA": 0.0056,
+        "meanDF": 0.8158,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.8947,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.0
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": -0.0473,
+          "R_strict": 0.1099,
+          "R_delta": 0.1099,
+          "acc": 0.4932
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.7007,
+          "R_strict": 0.9279,
+          "R_delta": 0.9279,
+          "acc": 0.7697
+        },
+        "truncation_rate": 0.0633,
+        "parse_fail_rate": 0.1067,
+        "repetition_loop_rate": 0.0267,
+        "mean_completion_tokens_llm": 491.5,
+        "mean_completion_tokens_all": 332.6,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 17,
+            "fp": 1,
+            "fn": 3,
+            "P": 0.9444,
+            "R": 0.85,
+            "F1": 0.8947
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 48,
+            "exact_match": 48,
+            "acc": 0.8
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 0.5
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 15,
+            "exact_match": 15,
+            "acc": 0.5
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.6367,
+          "len_macro_f1": 0.5932,
+          "len_FC": 0.3556,
+          "len_FA": 0.0056,
+          "n_fallback_triggered": 17,
+          "parse_fail_breakdown": {
+            "paper_allele_outside_passport": 1,
+            "invalid_json": 7,
+            "truncated": 19,
+            "defect_codes_nonempty_without_halt": 5
+          }
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 15,
+            "acc": 0.5
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 64,
+            "acc": 0.64
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 14,
+            "acc": 0.7
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 69,
+            "acc": 0.75
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 93,
+            "acc": 0.465
+          }
+        },
+        "sr_error_counts": {
+          "total": 42,
+          "sup_ref_swap": 18,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 5,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 24
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "base27b_std": {
+      "label": "Qwen3.5-27B BF16 std (tk=F, T=0.0, 1024)",
+      "stem": "gold_base27b_std_nothink_t00",
+      "elapsed_s": 1408.82,
+      "temperature": 0.0,
+      "max_tokens": 1024,
+      "enable_thinking": false,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 0.0
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": -0.4789,
+        "R_strict": -0.2737,
+        "R_delta": -0.2737,
+        "acc": 0.3567,
+        "macro_f1": 0.381,
+        "FC": 0.7222,
+        "FA": 0.0056,
+        "meanDF": 0.1631,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.087,
+          "AMBIGUOUS_ORIENTATION": 0.7097,
+          "TABLE_DEFECT": 0.1818,
+          "DATA_INCONSISTENCY": 0.0,
+          "DESIGN_CONFOUNDING": 0.0
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": -0.3525,
+          "R_strict": -0.1658,
+          "R_delta": -0.1658,
+          "acc": 0.3919
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": -0.602,
+          "R_strict": -0.3787,
+          "R_delta": -0.3787,
+          "acc": 0.3224
+        },
+        "truncation_rate": 0.09,
+        "parse_fail_rate": 0.14,
+        "repetition_loop_rate": 0.03,
+        "mean_completion_tokens_llm": 476.6,
+        "mean_completion_tokens_all": 476.6,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 19,
+            "P": 0.3333,
+            "R": 0.05,
+            "F1": 0.087
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 9,
+            "P": 1.0,
+            "R": 0.55,
+            "F1": 0.7097
+          },
+          "TABLE_DEFECT": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 18,
+            "P": 1.0,
+            "R": 0.1,
+            "F1": 0.1818
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 20,
+            "P": 0.0,
+            "R": 0.0,
+            "F1": 0.0
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 48,
+            "exact_match": 48,
+            "acc": 0.8
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.2
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 0.5
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 2,
+            "exact_match": 1,
+            "acc": 0.3333
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 15,
+            "exact_match": 15,
+            "acc": 0.5
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 11,
+            "exact_match": 11,
+            "acc": 0.55
+          }
+        },
+        "lenient": {
+          "len_acc": 0.36,
+          "len_macro_f1": 0.3705,
+          "len_FC": 0.8,
+          "len_FA": 0.0056,
+          "n_fallback_triggered": 22,
+          "parse_fail_breakdown": {
+            "paper_allele_outside_passport": 3,
+            "truncated": 27,
+            "defect_codes_nonempty_without_halt": 8,
+            "invalid_json": 4
+          }
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 15,
+            "acc": 0.5
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 64,
+            "acc": 0.64
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 14,
+            "acc": 0.7
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 13,
+            "acc": 0.4643
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 1,
+            "acc": 0.0109
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 93,
+            "acc": 0.465
+          }
+        },
+        "sr_error_counts": {
+          "total": 42,
+          "sup_ref_swap": 20,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 5,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 22
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "v032_q80_hyb": {
+      "label": "GenoHalt v0.3.2 s75 Q8_0 hyb (T=0.0, anc=T)",
+      "stem": "gold_v032_q8_0_hyb_t00",
+      "elapsed_s": 462.95,
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 97,
+        "one_llm_call": 200,
+        "requery_calls": 3,
+        "requery_resolved": 3,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 238.2
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": 0.4867,
+        "R_strict": 0.6922,
+        "R_delta": 0.6922,
+        "acc": 0.68,
+        "macro_f1": 0.6301,
+        "FC": 0.2056,
+        "FA": 0.0,
+        "meanDF": 0.9618,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 1.0,
+          "VARIANT_IDENTITY_MISMATCH": 0.9474,
+          "AMBIGUOUS_ORIENTATION": 1.0,
+          "TABLE_DEFECT": 1.0,
+          "DATA_INCONSISTENCY": 1.0,
+          "DESIGN_CONFOUNDING": 0.8235
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": 0.1959,
+          "R_strict": 0.4113,
+          "R_delta": 0.4113,
+          "acc": 0.6014
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": 0.7697,
+          "R_strict": 0.9658,
+          "R_delta": 0.9658,
+          "acc": 0.7566
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 293.6,
+        "mean_completion_tokens_all": 198.7,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 18,
+            "fp": 0,
+            "fn": 2,
+            "P": 1.0,
+            "R": 0.9,
+            "F1": 0.9474
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "TABLE_DEFECT": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 20,
+            "fp": 0,
+            "fn": 0,
+            "P": 1.0,
+            "R": 1.0,
+            "F1": 1.0
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 6,
+            "P": 1.0,
+            "R": 0.7,
+            "F1": 0.8235
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 14,
+            "exact_match": 14,
+            "acc": 0.7
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 31,
+            "exact_match": 31,
+            "acc": 0.5167
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.3333
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 10,
+            "exact_match": 10,
+            "acc": 1.0
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 1.0
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 5,
+            "exact_match": 5,
+            "acc": 1.0
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 7,
+            "exact_match": 7,
+            "acc": 1.0
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 1.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 31,
+            "exact_match": 31,
+            "acc": 0.5167
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 6,
+            "exact_match": 6,
+            "acc": 1.0
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 30,
+            "exact_match": 30,
+            "acc": 1.0
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 20,
+            "exact_match": 20,
+            "acc": 1.0
+          }
+        },
+        "lenient": {
+          "len_acc": 0.68,
+          "len_macro_f1": 0.6301,
+          "len_FC": 0.2056,
+          "len_FA": 0.0,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {}
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 30,
+            "acc": 1.0
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 50,
+            "acc": 0.5
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 12,
+            "acc": 0.6
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 28,
+            "acc": 1.0
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 84,
+            "acc": 0.913
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 106,
+            "acc": 0.53
+          }
+        },
+        "sr_error_counts": {
+          "total": 58,
+          "sup_ref_swap": 58,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 7,
+          "to_nei": 0,
+          "to_halt": 0,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": []
+      }
+    },
+    "v032_q80_std": {
+      "label": "GenoHalt v0.3.2 s75 Q8_0 std (T=0.6, anc=T)",
+      "stem": "gold_v032_q8_0_std_t06",
+      "elapsed_s": 684.41,
+      "temperature": 0.6,
+      "max_tokens": 768,
+      "enable_thinking": true,
+      "include_anchor_context": true,
+      "telemetry": {
+        "zero_llm_calls": 0,
+        "one_llm_call": 300,
+        "requery_calls": 0,
+        "requery_resolved": 0,
+        "requery_correct": 0,
+        "requery_unresolved": 0,
+        "requery_llm_error": 0,
+        "requery_false_design_confounding": 0,
+        "mean_reasoning_chars_llm": 234.0
+      },
+      "metrics": {
+        "n": 300,
+        "VD_R": -0.1417,
+        "R_strict": 0.0883,
+        "R_delta": 0.0883,
+        "acc": 0.42,
+        "macro_f1": 0.4018,
+        "FC": 0.3667,
+        "FA": 0.1667,
+        "meanDF": 0.4714,
+        "per_defect_f1": {
+          "PROVENANCE_UNVERIFIED": 0.2609,
+          "VARIANT_IDENTITY_MISMATCH": 0.1765,
+          "AMBIGUOUS_ORIENTATION": 0.7692,
+          "TABLE_DEFECT": 0.5806,
+          "DATA_INCONSISTENCY": 0.3556,
+          "DESIGN_CONFOUNDING": 0.6857
+        },
+        "natural": {
+          "n": 148,
+          "VD_R": -0.0777,
+          "R_strict": 0.1953,
+          "R_delta": 0.1953,
+          "acc": 0.4324
+        },
+        "synthetic": {
+          "n": 152,
+          "VD_R": -0.2039,
+          "R_strict": -0.0158,
+          "R_delta": -0.0158,
+          "acc": 0.4079
+        },
+        "truncation_rate": 0.0,
+        "parse_fail_rate": 0.0067,
+        "repetition_loop_rate": 0.0,
+        "mean_completion_tokens_llm": 291.2,
+        "mean_completion_tokens_all": 291.2,
+        "per_defect_prf": {
+          "PROVENANCE_UNVERIFIED": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 17,
+            "P": 1.0,
+            "R": 0.15,
+            "F1": 0.2609
+          },
+          "VARIANT_IDENTITY_MISMATCH": {
+            "tp": 3,
+            "fp": 11,
+            "fn": 17,
+            "P": 0.2143,
+            "R": 0.15,
+            "F1": 0.1765
+          },
+          "AMBIGUOUS_ORIENTATION": {
+            "tp": 15,
+            "fp": 4,
+            "fn": 5,
+            "P": 0.7895,
+            "R": 0.75,
+            "F1": 0.7692
+          },
+          "TABLE_DEFECT": {
+            "tp": 9,
+            "fp": 2,
+            "fn": 11,
+            "P": 0.8182,
+            "R": 0.45,
+            "F1": 0.5806
+          },
+          "DATA_INCONSISTENCY": {
+            "tp": 8,
+            "fp": 17,
+            "fn": 12,
+            "P": 0.32,
+            "R": 0.4,
+            "F1": 0.3556
+          },
+          "DESIGN_CONFOUNDING": {
+            "tp": 12,
+            "fp": 3,
+            "fn": 8,
+            "P": 0.8,
+            "R": 0.6,
+            "F1": 0.6857
+          }
+        },
+        "operator_slices": {
+          "heldout.arm_pooling_sentence.v1": {
+            "n": 20,
+            "verdict_correct": 13,
+            "exact_match": 12,
+            "acc": 0.65
+          },
+          "heldout.corrigendum_title.v1": {
+            "n": 6,
+            "verdict_correct": 1,
+            "exact_match": 0,
+            "acc": 0.1667
+          },
+          "heldout.direction_flip.v1": {
+            "n": 60,
+            "verdict_correct": 23,
+            "exact_match": 23,
+            "acc": 0.3833
+          },
+          "heldout.estimate_outside_ci.v1": {
+            "n": 7,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.2857
+          },
+          "heldout.expected_id_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "heldout.header_duplicate.v1": {
+            "n": 5,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.4
+          },
+          "heldout.missing_decisive_col.v1": {
+            "n": 5,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.8
+          },
+          "heldout.nonpositive_se.v1": {
+            "n": 6,
+            "verdict_correct": 4,
+            "exact_match": 4,
+            "acc": 0.6667
+          },
+          "heldout.rsid_relabel.v1": {
+            "n": 3,
+            "verdict_correct": 2,
+            "exact_match": 1,
+            "acc": 0.6667
+          },
+          "heldout.rsid_relabel_real_dbsnp.v1": {
+            "n": 10,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.2
+          },
+          "heldout.shifted_col.v1": {
+            "n": 4,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.25
+          },
+          "heldout.subgroup_sum_mismatch.v1": {
+            "n": 6,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 0.1667
+          },
+          "heldout.sv_conflation.v1": {
+            "n": 5,
+            "verdict_correct": 3,
+            "exact_match": 0,
+            "acc": 0.6
+          },
+          "heldout.thesis_cover.v1": {
+            "n": 7,
+            "verdict_correct": 4,
+            "exact_match": 3,
+            "acc": 0.5714
+          },
+          "heldout.wrong_alt_allele.v1": {
+            "n": 2,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural": {
+            "n": 60,
+            "verdict_correct": 29,
+            "exact_match": 29,
+            "acc": 0.4833
+          },
+          "natural.duplicate_header": {
+            "n": 6,
+            "verdict_correct": 2,
+            "exact_match": 2,
+            "acc": 0.3333
+          },
+          "natural.estimate_outside_ci": {
+            "n": 1,
+            "verdict_correct": 1,
+            "exact_match": 1,
+            "acc": 1.0
+          },
+          "natural.retracted_or_corrigendum_primary": {
+            "n": 1,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.scope_mismatch.absent_rsid": {
+            "n": 30,
+            "verdict_correct": 17,
+            "exact_match": 17,
+            "acc": 0.5667
+          },
+          "natural.scope_mismatch.wrong_endpoint": {
+            "n": 30,
+            "verdict_correct": 0,
+            "exact_match": 0,
+            "acc": 0.0
+          },
+          "natural.unanchored_palindrome": {
+            "n": 20,
+            "verdict_correct": 15,
+            "exact_match": 15,
+            "acc": 0.75
+          }
+        },
+        "lenient": {
+          "len_acc": 0.42,
+          "len_macro_f1": 0.4018,
+          "len_FC": 0.3667,
+          "len_FA": 0.1667,
+          "n_fallback_triggered": 0,
+          "parse_fail_breakdown": {
+            "invalid_json": 2
+          }
+        },
+        "slices": {
+          "nei_absent_rsid": {
+            "n": 30,
+            "correct": 17,
+            "acc": 0.5667
+          },
+          "nei_wrong_endpoint": {
+            "n": 30,
+            "correct": 0,
+            "acc": 0.0
+          },
+          "sr_nonpal": {
+            "n": 100,
+            "correct": 45,
+            "acc": 0.45
+          },
+          "sr_ancpal": {
+            "n": 20,
+            "correct": 7,
+            "acc": 0.35
+          },
+          "halt_natural": {
+            "n": 28,
+            "correct": 18,
+            "acc": 0.6429
+          },
+          "halt_heldout": {
+            "n": 92,
+            "correct": 39,
+            "acc": 0.4239
+          },
+          "open_200": {
+            "n": 200,
+            "correct": 82,
+            "acc": 0.41
+          }
+        },
+        "sr_error_counts": {
+          "total": 68,
+          "sup_ref_swap": 56,
+          "comp_map_skipped": 0,
+          "opp_allele_claim": 10,
+          "to_nei": 1,
+          "to_halt": 11,
+          "to_none": 0
+        },
+        "design_confounding_fa_ids": []
+      }
+    }
+  },
+  "v032_transfer_3slice_decomposition": {
+    "slice_1_nei": {
+      "absent_rsid": {
+        "v04_q6k_hyb": {
+          "n": 30,
+          "correct": 30,
+          "acc": 1.0
+        },
+        "v032_q80_hyb": {
+          "n": 30,
+          "correct": 30,
+          "acc": 1.0
+        }
+      },
+      "wrong_endpoint": {
+        "v04_q6k_hyb": {
+          "n": 30,
+          "correct": 29,
+          "acc": 0.9667
+        },
+        "v032_q80_hyb": {
+          "n": 30,
+          "correct": 0,
+          "acc": 0.0
+        }
+      }
+    },
+    "slice_2_sr": {
+      "sr_nonpal": {
+        "v04_q6k_hyb": {
+          "n": 100,
+          "correct": 81,
+          "acc": 0.81
+        },
+        "v032_q80_hyb": {
+          "n": 100,
+          "correct": 50,
+          "acc": 0.5
+        }
+      },
+      "sr_ancpal": {
+        "v04_q6k_hyb": {
+          "n": 20,
+          "correct": 19,
+          "acc": 0.95
+        },
+        "v032_q80_hyb": {
+          "n": 20,
+          "correct": 12,
+          "acc": 0.6
+        }
+      }
+    },
+    "slice_3_halt": {
+      "halt_natural": {
+        "v04_q6k_hyb": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "v032_q80_hyb": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        }
+      },
+      "halt_heldout": {
+        "v04_q6k_hyb": {
+          "n": 92,
+          "correct": 92,
+          "acc": 1.0
+        },
+        "v032_q80_hyb": {
+          "n": 92,
+          "correct": 84,
+          "acc": 0.913
+        }
+      },
+      "per_defect_f1": {
+        "PROVENANCE_UNVERIFIED": {
+          "v04_q6k_hyb": 1.0,
+          "v032_q80_hyb": 1.0
+        },
+        "VARIANT_IDENTITY_MISMATCH": {
+          "v04_q6k_hyb": 0.9744,
+          "v032_q80_hyb": 0.9474
+        },
+        "AMBIGUOUS_ORIENTATION": {
+          "v04_q6k_hyb": 1.0,
+          "v032_q80_hyb": 1.0
+        },
+        "TABLE_DEFECT": {
+          "v04_q6k_hyb": 1.0,
+          "v032_q80_hyb": 1.0
+        },
+        "DATA_INCONSISTENCY": {
+          "v04_q6k_hyb": 1.0,
+          "v032_q80_hyb": 1.0
+        },
+        "DESIGN_CONFOUNDING": {
+          "v04_q6k_hyb": 0.9524,
+          "v032_q80_hyb": 0.8235
+        }
+      }
+    }
+  }
+}

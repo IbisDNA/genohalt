@@ -1,0 +1,854 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "split_disjointness": {
+    "component_overlap": [],
+    "source_doc_overlap": [],
+    "rsid_overlap": []
+  },
+  "splits": {
+    "gold": {
+      "n": 300,
+      "class_counts": {
+        "NOT_ENOUGH_INFO": 60,
+        "HALT_DEFECT": 120,
+        "REFUTES": 60,
+        "SUPPORTS": 60
+      },
+      "defect_code_counts": {
+        "TABLE_DEFECT": 20,
+        "DESIGN_CONFOUNDING": 20,
+        "VARIANT_IDENTITY_MISMATCH": 20,
+        "AMBIGUOUS_ORIENTATION": 20,
+        "PROVENANCE_UNVERIFIED": 20,
+        "DATA_INCONSISTENCY": 20
+      },
+      "operators": {
+        "natural.scope_mismatch": 60,
+        "heldout.header_duplicate.v1": 20,
+        "heldout.arm_pooling_sentence.v1": 20,
+        "heldout.direction_flip.v1": 60,
+        "heldout.rsid_relabel.v1": 20,
+        "natural": 50,
+        "natural.unanchored_palindrome": 20,
+        "heldout.thesis_cover.v1": 8,
+        "heldout.estimate_outside_ci.v1": 20,
+        "heldout.hgvs_anchor.v1": 10,
+        "natural.retracted_or_corrigendum_primary": 12
+      },
+      "sr_claim_directions": {
+        "increase": 60,
+        "decrease": 60
+      },
+      "train_prose_slot_dist": {},
+      "max_prompt_chars": 8738,
+      "palindromic_by_class": {
+        "SUPPORTS": "10/60",
+        "REFUTES": "10/60",
+        "NOT_ENOUGH_INFO": "10/60",
+        "HALT_DEFECT": "21/120"
+      }
+    },
+    "val": {
+      "n": 150,
+      "class_counts": {
+        "SUPPORTS": 30,
+        "NOT_ENOUGH_INFO": 30,
+        "REFUTES": 30,
+        "HALT_DEFECT": 60
+      },
+      "defect_code_counts": {
+        "PROVENANCE_UNVERIFIED": 10,
+        "VARIANT_IDENTITY_MISMATCH": 10,
+        "TABLE_DEFECT": 10,
+        "DATA_INCONSISTENCY": 10,
+        "DESIGN_CONFOUNDING": 10,
+        "AMBIGUOUS_ORIENTATION": 10
+      },
+      "operators": {
+        "natural": 26,
+        "natural.scope_mismatch": 30,
+        "heldout.direction_flip.v1": 30,
+        "heldout.thesis_cover.v1": 10,
+        "heldout.rsid_relabel.v1": 10,
+        "heldout.header_duplicate.v1": 10,
+        "heldout.estimate_outside_ci.v1": 10,
+        "heldout.arm_pooling_sentence.v1": 10,
+        "heldout.hgvs_anchor.v1": 4,
+        "natural.unanchored_palindrome": 10
+      },
+      "sr_claim_directions": {
+        "increase": 30,
+        "decrease": 30
+      },
+      "train_prose_slot_dist": {},
+      "max_prompt_chars": 7745,
+      "palindromic_by_class": {
+        "SUPPORTS": "4/30",
+        "REFUTES": "3/30",
+        "NOT_ENOUGH_INFO": "5/30",
+        "HALT_DEFECT": "10/60"
+      }
+    },
+    "train": {
+      "n": 1530,
+      "class_counts": {
+        "NOT_ENOUGH_INFO": 306,
+        "SUPPORTS": 306,
+        "REFUTES": 306,
+        "HALT_DEFECT": 612
+      },
+      "defect_code_counts": {
+        "DESIGN_CONFOUNDING": 102,
+        "AMBIGUOUS_ORIENTATION": 102,
+        "DATA_INCONSISTENCY": 102,
+        "TABLE_DEFECT": 102,
+        "VARIANT_IDENTITY_MISMATCH": 102,
+        "PROVENANCE_UNVERIFIED": 102
+      },
+      "operators": {
+        "natural.scope_mismatch": 306,
+        "train.spdi_anchor.v1": 21,
+        "train.direction_flip_text.v1": 306,
+        "natural": 285,
+        "train.mixed_assay_sentence.v1": 102,
+        "natural.unanchored_palindrome": 102,
+        "train.cell_drift.v1": 102,
+        "train.header_typo.v1": 102,
+        "train.aliased_rsid.v1": 102,
+        "train.wrong_doi_header.v1": 102
+      },
+      "sr_claim_directions": {
+        "decrease": 306,
+        "increase": 306
+      },
+      "train_prose_slot_dist": {
+        "P3": 91,
+        "P1": 78,
+        "P2": 77
+      },
+      "max_prompt_chars": 14283,
+      "palindromic_by_class": {
+        "SUPPORTS": "21/306",
+        "REFUTES": "21/306",
+        "NOT_ENOUGH_INFO": "51/306",
+        "HALT_DEFECT": "102/612"
+      }
+    }
+  },
+  "exports": {
+    "trl_rows": 1530,
+    "sft_rows": 900,
+    "sft_dropped_len": 0,
+    "trl_gitignored": true,
+    "trl_sha256": "5e88b7d34e27c20cf43b75513bd519e224061c31a18fa05d093636ee35c19cc2",
+    "trl_rebuild_cmd": "PYTHONPATH=src python3 -m genohalt.cp4_builder --export-trl-only"
+  },
+  "double_code_n": 60,
+  "passport_audit": {
+    "rules": {
+      "min_dominant_joint_af": 0.05,
+      "min_joint_an": 50000,
+      "max_sibling_joint_af": 0.001,
+      "require_clean_site_qc": true,
+      "allowed_joint_meta_tags": [
+        "discrepant_frequencies",
+        "not_called_in_exomes",
+        "not_called_in_genomes"
+      ],
+      "independent_of_paper": true
+    },
+    "input_cached_refsnp": 4659,
+    "input_passports": 3981,
+    "output_passports": 3932,
+    "rescued_total": 2082,
+    "quarantined_total": 384,
+    "rejected_total": 223,
+    "stats": {
+      "single_alt_kept": 1332,
+      "multiallelic_audited": 2305,
+      "built_dominant_gnomad": 1787,
+      "rescued_dominant_gnomad": 295,
+      "single_alt_new_built": 518,
+      "rejected_ambiguous_multiallelic": 222,
+      "rejected_singleton_or_filtered_trap": 1,
+      "unbuilt_unplaced_or_indel": 114,
+      "quarantined_api_error": 384,
+      "single_alt_absent_or_ac0": 5,
+      "single_alt_invalid_passport": 1
+    },
+    "rescued_sample": [
+      {
+        "rsid": "rs10008015",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "G": 0.0,
+          "T": 0.92354078
+        },
+        "an_by_alt": {
+          "G": 0,
+          "T": 152068
+        },
+        "status_by_alt": {
+          "G": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10008492",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "G": 0.0,
+          "T": 0.59826852
+        },
+        "an_by_alt": {
+          "G": 0,
+          "T": 152124
+        },
+        "status_by_alt": {
+          "G": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "reason": "rescued_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10011025",
+        "chosen_alt": "G",
+        "af_by_alt": {
+          "C": 6.58e-06,
+          "G": 0.1905485
+        },
+        "an_by_alt": {
+          "C": 152064,
+          "G": 152124
+        },
+        "status_by_alt": {
+          "C": "found",
+          "G": "found"
+        },
+        "exome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10011796",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "C": 0.57879486,
+          "G": 0.0
+        },
+        "an_by_alt": {
+          "C": 151850,
+          "G": 0
+        },
+        "status_by_alt": {
+          "C": "found",
+          "G": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10012",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "A": 1.26e-06,
+          "C": 0.29778759,
+          "T": 6.3e-07
+        },
+        "an_by_alt": {
+          "A": 1593386,
+          "C": 1593196,
+          "T": 1593458
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10036648",
+        "chosen_alt": "G",
+        "af_by_alt": {
+          "A": 0.0,
+          "G": 0.57768116
+        },
+        "an_by_alt": {
+          "A": 0,
+          "G": 151800
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "G": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10038177",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "A": 0.0,
+          "T": 0.48258697
+        },
+        "an_by_alt": {
+          "A": 0,
+          "T": 1592830
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10045431",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "C": 0.78155991,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "C": 152060,
+          "T": 0
+        },
+        "status_by_alt": {
+          "C": "found",
+          "T": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "C": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "C": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10050214",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "A": 3.113e-05,
+          "C": 0.0,
+          "T": 0.13549387
+        },
+        "an_by_alt": {
+          "A": 128482,
+          "C": 0,
+          "T": 128456
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10050860",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "G": 6.2e-07,
+          "T": 0.19499199
+        },
+        "an_by_alt": {
+          "G": 1612226,
+          "T": 1608984
+        },
+        "status_by_alt": {
+          "G": "found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "G": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10061804",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.30113106,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "A": 152070,
+          "T": 0
+        },
+        "status_by_alt": {
+          "A": "found",
+          "T": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10066436",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "A": 1.314e-05,
+          "T": 0.17036326
+        },
+        "an_by_alt": {
+          "A": 152162,
+          "T": 152122
+        },
+        "status_by_alt": {
+          "A": "found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10068717",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "A": 0.0,
+          "G": 0.0,
+          "T": 0.67067387
+        },
+        "an_by_alt": {
+          "A": 0,
+          "G": 0,
+          "T": 151810
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "G": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "G": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "G": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs1007966",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.49475685,
+          "C": 0.0,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "A": 152008,
+          "C": 0,
+          "T": 0
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "not_found",
+          "T": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10086568",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.33318202,
+          "C": 0.0
+        },
+        "an_by_alt": {
+          "A": 151998,
+          "C": 0
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10087241",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.57014762,
+          "C": 0.0,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "A": 152008,
+          "C": 0,
+          "T": 0
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "not_found",
+          "T": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs1008953",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "A": 0.0,
+          "C": 0.79078387,
+          "G": 0.0
+        },
+        "an_by_alt": {
+          "A": 152082,
+          "C": 152168,
+          "G": 0
+        },
+        "status_by_alt": {
+          "A": "ac0",
+          "C": "found",
+          "G": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "A": [
+            "AC0"
+          ],
+          "C": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10090154",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "A": 0.0,
+          "C": 0.87689202
+        },
+        "an_by_alt": {
+          "A": 0,
+          "C": 152086
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "C": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10098470",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.13453015,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "A": 152516,
+          "T": 152516
+        },
+        "status_by_alt": {
+          "A": "found",
+          "T": "ac0"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "T": [
+            "AC0"
+          ]
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10100265",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "C": 0.59803353,
+          "G": 0.0,
+          "T": 0.0
+        },
+        "an_by_alt": {
+          "C": 151846,
+          "G": 0,
+          "T": 0
+        },
+        "status_by_alt": {
+          "C": "found",
+          "G": "not_found",
+          "T": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "C": [],
+          "G": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "C": [],
+          "G": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs1010269",
+        "chosen_alt": "G",
+        "af_by_alt": {
+          "C": 0.0,
+          "G": 0.73230862
+        },
+        "an_by_alt": {
+          "C": 0,
+          "G": 152108
+        },
+        "status_by_alt": {
+          "C": "not_found",
+          "G": "found"
+        },
+        "exome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "C": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10107182",
+        "chosen_alt": "T",
+        "af_by_alt": {
+          "A": 0.0,
+          "T": 0.74648396
+        },
+        "an_by_alt": {
+          "A": 0,
+          "T": 152160
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "T": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "T": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10114470",
+        "chosen_alt": "C",
+        "af_by_alt": {
+          "A": 0.0,
+          "C": 0.74751603
+        },
+        "an_by_alt": {
+          "A": 152176,
+          "C": 152176
+        },
+        "status_by_alt": {
+          "A": "ac0",
+          "C": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [
+            "AC0"
+          ],
+          "C": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs1012068",
+        "chosen_alt": "G",
+        "af_by_alt": {
+          "A": 0.0,
+          "C": 0.0,
+          "G": 0.3650894
+        },
+        "an_by_alt": {
+          "A": 0,
+          "C": 0,
+          "G": 151908
+        },
+        "status_by_alt": {
+          "A": "not_found",
+          "C": "not_found",
+          "G": "found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "G": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": [],
+          "G": []
+        },
+        "reason": "built_dominant_gnomad"
+      },
+      {
+        "rsid": "rs10138253",
+        "chosen_alt": "A",
+        "af_by_alt": {
+          "A": 0.84022627,
+          "C": 0.0
+        },
+        "an_by_alt": {
+          "A": 1598254,
+          "C": 0
+        },
+        "status_by_alt": {
+          "A": "found",
+          "C": "not_found"
+        },
+        "exome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "genome_filters_by_alt": {
+          "A": [],
+          "C": []
+        },
+        "reason": "built_dominant_gnomad"
+      }
+    ]
+  },
+  "train_source_redacted_note": "Accepted: gold (n=300) and val (n=150) pass source_redacted strictly including legacy macro_f1_le_majority=true; train (n=1530) balanced_accuracy=0.2440-0.2508 with nb_min_df_1 accuracy=0.4004 (+0.0004, ~0.6 items over 0.4000) because train anchored-palindromic SUPPORTS/REFUTES rate is 21/306 (6.9%) vs 16.7% in gold/NEI/HALT."
+}

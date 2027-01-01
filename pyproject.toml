@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genohalt"
+version = "0.4.0"
+description = "Verification of single-variant association claims in the genomics literature"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+harvest = ["pandas", "pyarrow"]
+analysis = ["numpy"]
+
+[project.scripts]
+genohalt = "genohalt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

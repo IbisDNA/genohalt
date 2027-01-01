@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "min_dominant_joint_af": 0.05,
+    "min_joint_an": 50000,
+    "max_sibling_joint_af": 0.001,
+    "require_clean_site_qc": true,
+    "independent_of_paper": true
+  },
+  "new_todo": 1000,
+  "refsnp_fetched": 930,
+  "refsnp_cached": 62,
+  "refsnp_failed": 8,
+  "gnomad_vids_queried": 1765,
+  "new_passports_built": 751,
+  "output_audited_passports": 4683,
+  "stats": {
+    "single_alt_new_built": 331,
+    "multiallelic_audited": 475,
+    "built_dominant_gnomad": 420,
+    "rejected_ambiguous_multiallelic": 55,
+    "single_alt_absent_or_ac0": 4,
+    "quarantined_api_error": 155
+  }
+}

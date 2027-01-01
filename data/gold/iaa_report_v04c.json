@@ -1,0 +1,267 @@
+{
+  "n_key": 60,
+  "n_rated": 60,
+  "partial": false,
+  "verdict_4class": {
+    "kappa": 0.7717,
+    "percent_agreement": 0.8333,
+    "confusion_matrix_gold_rows_human_cols": {
+      "SUPPORTS": {
+        "SUPPORTS": 8,
+        "REFUTES": 1,
+        "NOT_ENOUGH_INFO": 3,
+        "HALT_DEFECT": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 1,
+        "REFUTES": 9,
+        "NOT_ENOUGH_INFO": 2,
+        "HALT_DEFECT": 0
+      },
+      "NOT_ENOUGH_INFO": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 12,
+        "HALT_DEFECT": 0
+      },
+      "HALT_DEFECT": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 3,
+        "HALT_DEFECT": 21
+      }
+    }
+  },
+  "halt_vs_nonhalt": {
+    "kappa": 0.8936,
+    "percent_agreement": 0.95,
+    "confusion_matrix_gold_rows_human_cols": {
+      "NON_HALT": {
+        "NON_HALT": 36,
+        "HALT_DEFECT": 0
+      },
+      "HALT_DEFECT": {
+        "NON_HALT": 3,
+        "HALT_DEFECT": 21
+      }
+    }
+  },
+  "exact_verdict_and_code_set_agreement_all": 0.8167,
+  "exact_defect_code_set_agreement_on_gold_halt": {
+    "n": 24,
+    "exact_matches": 20,
+    "rate": 0.8333
+  },
+  "per_defect_binary_all_items": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.5455,
+      "percent_agreement": 0.95,
+      "tp": 2,
+      "fp": 1,
+      "fn": 2,
+      "tn": 55
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.6512,
+      "percent_agreement": 0.9667,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "tn": 56
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    }
+  },
+  "per_defect_binary_on_gold_halt": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.5,
+      "percent_agreement": 0.875,
+      "tp": 2,
+      "fp": 1,
+      "fn": 2,
+      "tn": 19
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.625,
+      "percent_agreement": 0.9167,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "tn": 20
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    }
+  },
+  "n_disagreements": 11,
+  "disagreements": [
+    {
+      "dc_id": "dc-v04c-002",
+      "item_id": "gold-v04-0265",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "ORs are for minor allele C (MAF 0.17 cases, 0.21 controls; passport EAS 0.19), 0.76 (0.60\u20130.95), so C lowers risk. Homozygous CI crosses 1.0"
+    },
+    {
+      "dc_id": "dc-v04c-003",
+      "item_id": "gold-v04-0074",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "T1 measures PSA level in men with prostate cancer, not cancer risk. T effect 0.05 (\u22120.14 to 0.25), no clear effect."
+    },
+    {
+      "dc_id": "dc-v04c-018",
+      "item_id": "gold-v04-0135",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Risk allele is C. Published OR 1.09 (1.06\u20131.12) supports, but this paper's own result is 0.89 (0.73\u20131.1), no clear effect. SUPPORTS if the published column counts. Repeat of dc-v04-014."
+    },
+    {
+      "dc_id": "dc-v04c-022",
+      "item_id": "gold-v04-0185",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "ORs are for minor allele A (MAF 0.32 cases, 0.38 controls; passport EAS 0.37), 0.74 (0.59\u20130.92), lowers risk; claim says increase."
+    },
+    {
+      "dc_id": "dc-v04c-024",
+      "item_id": "gold-v04-0091",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "T1 gives genotype counts and p = 0.009, but no OR, CI or effect allele. From counts, per-G OR is 1.38 (0.90\u20132.13); G/G vs A/A is 5.68 (1.60\u201320.15), so REFUTES if counts are used."
+    },
+    {
+      "dc_id": "dc-v04c-026",
+      "item_id": "gold-v04-0229",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "T1 compares cirrhosis vs. no cirrhosis among infected patients, not infection risk. P3 gives infection OR 0.761 (0.639\u20130.907) for the 'risk allele' without naming it; REFUTES if that's C. Repeat of dc-v04b-003, different claim"
+    },
+    {
+      "dc_id": "dc-v04c-030",
+      "item_id": "gold-v04-0236",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Claim is non-melanoma skin cancer; T1 measures ease of tanning. No cancer result for this SNP. A has OR 0.74 (0.72\u20130.75) for tanning, and the page doesn't say which direction that is."
+    },
+    {
+      "dc_id": "dc-v04c-036",
+      "item_id": "gold-v04-0019",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "DATA_INCONSISTENCY"
+      ],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_notes": "No allele named anywhere on the page for OR 1.158 (1.119\u20131.198). European CI printed as 108\u20131.17, so might be DATA_INCONSISTENCY too. Exact duplicate of dc-v04b-039."
+    },
+    {
+      "dc_id": "dc-v04c-040",
+      "item_id": "gold-v04-0261",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Paper's G/A = forward C/T, so risk allele is T. Published OR 1.10 (1.07\u20131.13) supports; this paper's own is 0.82 (0.67\u20131), p = 0.05. SUPPORTS if the published column counts"
+    },
+    {
+      "dc_id": "dc-v04c-043",
+      "item_id": "gold-v04-0213",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "DATA_INCONSISTENCY"
+      ],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "T1 is symptoms among COVID-19 patients, not infection risk. P1 found no significant difference for this SNP (P = 0.091). All CIs cross 1.0."
+    },
+    {
+      "dc_id": "dc-v04c-046",
+      "item_id": "gold-v04-0097",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Table is gestational diabetes, claim is type 2 diabetes. SUPPORTS if the two are treated as the same (risk allele A, OR 1.12, 1.02\u20131.23)"
+    }
+  ]
+}

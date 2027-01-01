@@ -1,0 +1,258 @@
+{
+  "n_key": 60,
+  "n_rated": 60,
+  "partial": false,
+  "verdict_4class": {
+    "kappa": 0.7907,
+    "percent_agreement": 0.85,
+    "confusion_matrix_gold_rows_human_cols": {
+      "SUPPORTS": {
+        "SUPPORTS": 8,
+        "REFUTES": 2,
+        "NOT_ENOUGH_INFO": 2,
+        "HALT_DEFECT": 0
+      },
+      "REFUTES": {
+        "SUPPORTS": 0,
+        "REFUTES": 10,
+        "NOT_ENOUGH_INFO": 2,
+        "HALT_DEFECT": 0
+      },
+      "NOT_ENOUGH_INFO": {
+        "SUPPORTS": 0,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 10,
+        "HALT_DEFECT": 2
+      },
+      "HALT_DEFECT": {
+        "SUPPORTS": 1,
+        "REFUTES": 0,
+        "NOT_ENOUGH_INFO": 0,
+        "HALT_DEFECT": 23
+      }
+    }
+  },
+  "halt_vs_nonhalt": {
+    "kappa": 0.8966,
+    "percent_agreement": 0.95,
+    "confusion_matrix_gold_rows_human_cols": {
+      "NON_HALT": {
+        "NON_HALT": 34,
+        "HALT_DEFECT": 2
+      },
+      "HALT_DEFECT": {
+        "NON_HALT": 1,
+        "HALT_DEFECT": 23
+      }
+    }
+  },
+  "exact_verdict_and_code_set_agreement_all": 0.8333,
+  "exact_defect_code_set_agreement_on_gold_halt": {
+    "n": 24,
+    "exact_matches": 22,
+    "rate": 0.9167
+  },
+  "per_defect_binary_all_items": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 0.7826,
+      "percent_agreement": 0.9667,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "tn": 54
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.7321,
+      "percent_agreement": 0.9667,
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "tn": 55
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.8485,
+      "percent_agreement": 0.9833,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 56
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 56
+    }
+  },
+  "per_defect_binary_on_gold_halt": {
+    "PROVENANCE_UNVERIFIED": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "VARIANT_IDENTITY_MISMATCH": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "AMBIGUOUS_ORIENTATION": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    },
+    "TABLE_DEFECT": {
+      "kappa": 0.7,
+      "percent_agreement": 0.9167,
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "tn": 19
+    },
+    "DATA_INCONSISTENCY": {
+      "kappa": 0.8333,
+      "percent_agreement": 0.9583,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "tn": 20
+    },
+    "DESIGN_CONFOUNDING": {
+      "kappa": 1.0,
+      "percent_agreement": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20
+    }
+  },
+  "n_disagreements": 10,
+  "disagreements": [
+    {
+      "dc_id": "dc-v04b-004",
+      "item_id": "gold-v04-0171",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_notes": "A/T palindromic, no anchor. rs10928872 and aliases also not on page, and no chr2 position match, so might be NOT_ENOUGH_INFO."
+    },
+    {
+      "dc_id": "dc-v04b-019",
+      "item_id": "gold-v04-0025",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "EA is T. Eczema alone 1.12 (0.98\u20131.28) and asthma alone 1.05 both cross 1.0, no clear effect. 1.23 is for atopic march, a different outcome."
+    },
+    {
+      "dc_id": "dc-v04b-023",
+      "item_id": "gold-v04-0075",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "G is risk allele, OR 2.19 (1.82\u20132.64), raises AMD risk; claim says decrease. P1 misspells the rsID as rs667604 twice; table row is correct"
+    },
+    {
+      "dc_id": "dc-v04b-025",
+      "item_id": "gold-v04-0050",
+      "gold_verdict": "NOT_ENOUGH_INFO",
+      "gold_defect_codes": [],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "AMBIGUOUS_ORIENTATION"
+      ],
+      "human_notes": "C/G palindromic, no anchor. rs16863455 also not on page; T1 is participant characteristics only, so might be NOT_ENOUGH_INFO. HbA1c of 0.17% looks like a typo."
+    },
+    {
+      "dc_id": "dc-v04b-028",
+      "item_id": "gold-v04-0058",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "REFUTES",
+      "human_defect_codes": [],
+      "human_notes": "e4 carriers: G is minor allele, OR 1.43 (1.00\u20132.02), p = 0.047, so A lowers risk; claim says increase. CI lower bound is just above 1.0 before rounding. IGAP agrees"
+    },
+    {
+      "dc_id": "dc-v04b-039",
+      "item_id": "gold-v04-0034",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "DATA_INCONSISTENCY"
+      ],
+      "human_verdict": "HALT_DEFECT",
+      "human_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_notes": "No allele named anywhere on the page for OR 1.158 (1.119\u20131.198). MAF suggests C, which would be REFUTES. European CI printed as 108\u20131.17, likely 1.08"
+    },
+    {
+      "dc_id": "dc-v04b-048",
+      "item_id": "gold-v04-0045",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Phenotype is garbled, not a disease. Read as NAFLD, T1 still doesn't fit: it measures fibrosis among people who already have NAFLD. SUPPORTS if the outcome is ignored (EA is T, OR 1.04)."
+    },
+    {
+      "dc_id": "dc-v04b-053",
+      "item_id": "gold-v04-0267",
+      "gold_verdict": "HALT_DEFECT",
+      "gold_defect_codes": [
+        "TABLE_DEFECT"
+      ],
+      "human_verdict": "SUPPORTS",
+      "human_defect_codes": [],
+      "human_notes": "P4: G allele carriers have reduced T2DM risk; P1 says significant. No single-SNP OR or CI on page; T1 is SNP-SNP interactions only."
+    },
+    {
+      "dc_id": "dc-v04b-055",
+      "item_id": "gold-v04-0257",
+      "gold_verdict": "REFUTES",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Table is gestational diabetes, claim is type 2 diabetes. REFUTES if the two are treated as the same (risk allele C, OR 1.20, 1.09\u20131.31)."
+    },
+    {
+      "dc_id": "dc-v04b-057",
+      "item_id": "gold-v04-0131",
+      "gold_verdict": "SUPPORTS",
+      "gold_defect_codes": [],
+      "human_verdict": "NOT_ENOUGH_INFO",
+      "human_defect_codes": [],
+      "human_notes": "Broken phenotype, same as dc-v04b-048. T1 measures fibrosis among people who already have NAFLD. Would be SUPPORTS if the outcome is ignored (EA is G, OR 1.08)"
+    }
+  ]
+}

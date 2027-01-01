@@ -1,0 +1,90 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "smoke_items": 60,
+  "class_counts": {
+    "SUPPORTS": 12,
+    "REFUTES": 12,
+    "HALT_DEFECT": 24,
+    "NOT_ENOUGH_INFO": 12
+  },
+  "defect_code_counts": {
+    "DATA_INCONSISTENCY": 4,
+    "VARIANT_IDENTITY_MISMATCH": 4,
+    "TABLE_DEFECT": 4,
+    "DESIGN_CONFOUNDING": 4,
+    "AMBIGUOUS_ORIENTATION": 4,
+    "PROVENANCE_UNVERIFIED": 4
+  },
+  "unique_rsids": 60,
+  "mutation_operators": {
+    "natural": 12,
+    "heldout.direction_flip.v1": 12,
+    "heldout.estimate_outside_ci.v1": 4,
+    "heldout.rsid_relabel.v1": 4,
+    "heldout.header_duplicate.v1": 4,
+    "heldout.arm_pooling_sentence.v1": 4,
+    "natural.unanchored_palindrome": 4,
+    "natural.scope_mismatch": 12,
+    "natural.retracted_article": 1,
+    "natural.corrigendum_notice": 1,
+    "heldout.thesis_cover.v1": 2
+  },
+  "heldout_operators": [
+    "heldout.arm_pooling_sentence.v1",
+    "heldout.direction_flip.v1",
+    "heldout.estimate_outside_ci.v1",
+    "heldout.header_duplicate.v1",
+    "heldout.rsid_relabel.v1",
+    "heldout.thesis_cover.v1"
+  ],
+  "train_operators_reserved": [
+    "train.aliased_rsid.v1",
+    "train.cell_drift.v1",
+    "train.direction_flip_text.v1",
+    "train.header_typo.v1",
+    "train.mixed_assay_sentence.v1",
+    "train.wrong_doi_header.v1"
+  ],
+  "gates": {
+    "validate_dataset_item": "60/60 pass",
+    "split_disjointness_pmcid_folds": {
+      "component_overlap": [],
+      "source_doc_overlap": [],
+      "rsid_overlap": []
+    },
+    "oracle": {
+      "failures": 0,
+      "mean_total": 1.933
+    },
+    "trivial_policy_gate": {
+      "passed": true,
+      "max_expected_reward": -0.14,
+      "worst_policy": {
+        "policy": "p1_lead_sentence",
+        "verdict": "HALT_DEFECT",
+        "defect_code": "DESIGN_CONFOUNDING",
+        "quote": "P1[0]",
+        "expected_reward": -0.14
+      }
+    },
+    "source_redacted": {
+      "passed": true,
+      "majority_accuracy": 0.4,
+      "majority_macro_f1": 0.1429,
+      "models": {
+        "nb_min_df_1": {
+          "accuracy": 0.4,
+          "macro_f1": 0.1429
+        },
+        "nb_min_df_2": {
+          "accuracy": 0.2944,
+          "macro_f1": 0.136
+        },
+        "nb_min_df_3": {
+          "accuracy": 0.2944,
+          "macro_f1": 0.136
+        }
+      }
+    }
+  }
+}

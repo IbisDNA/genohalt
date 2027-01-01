@@ -1,0 +1,28 @@
+{
+  "schema_version": "genohalt-v0.3",
+  "seed": 20270411,
+  "SMOKE_N": 60,
+  "SMOKE_CLASS_COUNTS": {
+    "SUPPORTS": 12,
+    "REFUTES": 12,
+    "NOT_ENOUGH_INFO": 12,
+    "HALT_DEFECT": 24
+  },
+  "SMOKE_PER_DEFECT_CODE": 4,
+  "GOLD_TARGET_N": 300,
+  "GOLD_CLASS_COUNTS": {
+    "SUPPORTS": 60,
+    "REFUTES": 60,
+    "NOT_ENOUGH_INFO": 60,
+    "HALT_DEFECT": 120
+  },
+  "GOLD_PER_DEFECT_CODE": 20,
+  "DOUBLE_CODE_N": 60,
+  "DOUBLE_CODE_CLASS_COUNTS": {
+    "SUPPORTS": 12,
+    "REFUTES": 12,
+    "NOT_ENOUGH_INFO": 12,
+    "HALT_DEFECT": 24
+  },
+  "TRIVIAL_POLICY_MARGIN": -0.1
+}
