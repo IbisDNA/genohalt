@@ -23,7 +23,7 @@ For online lookup, supply the article and variant identifiers, for example `geno
 
 ## Run the local model
 
-Download [the Q6_K file](https://huggingface.co/IbisDNA/genohalt-4b-v0.4-GGUF/tree/main) and compare its checksum with [the model card](docs/HF_MODEL_CARD.md). The 3.56 GB figure describes the model file. Runtime memory also depends on the context length and server configuration.
+Download [the Q6_K file](https://huggingface.co/IbisDNA/genohalt-4b-v0.4-GGUF/blob/main/genohalt-v0.4-s150.Q6_K.gguf) and compare its checksum with [the model card](docs/HF_MODEL_CARD.md). The 3.56 GB figure describes the model file. Runtime memory also depends on the context length and server configuration.
 
 With `llama-server` on your path, start the server in the directory containing the model.
 
@@ -71,6 +71,7 @@ The tests use local data and a loopback HTTP fixture. The last command regenerat
 - [Data](data/) includes the training, validation, and evaluation splits, annotation packets and scoring keys, license ledgers, and quarantine reports. The published evaluation labels are available for replication. Use a new holdout for future model selection.
 - [Verification code](src/genohalt/verify/), [prompt and output contracts](src/genohalt/contracts.py), and [reward implementation](src/genohalt/grader.py) define the task. The v0.3 specification and earlier manifests document the historical comparisons.
 - [Training](src/genohalt/train/) and [evaluation scripts](scripts/) include the GPU launchers for the study. These expect disposable Colab machines with the project at `/content/genohalt`, the required GPU software, and staged checkpoints. The launchers can install packages and replace temporary model directories. Use the CLI above for ordinary inference.
+- The full [GGUF evaluation launcher](scripts/run_m4_leg2_l4.sh) also requires the separately archived v0.3.2 Q8_0 file for its transfer comparison. The v0.4 downloads cover the two v0.4 quantizations. You can run the CLI examples above with Q6_K alone.
 - [Statistical analysis](scripts/analyze_m4_gold.py) requires NumPy (`pip install -e '.[analysis]'`), per-item evaluation outputs, and the reference cache. The distribution includes aggregate results and checksums. Raw inference logs, caches, and intermediate checkpoints are excluded.
 
 ## Attribution and licenses

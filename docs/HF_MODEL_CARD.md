@@ -82,6 +82,6 @@ Q6_K and Q8_0 each returned 279 correct hybrid verdicts. The BF16 hybrid returne
 
 The Q6_K hybrid reversed 19 of 120 directional claims. Check the effect allele and the reference allele before using a directional verdict. On the other 180 items, it issued one directional verdict. These are distinct error categories.
 
-The benchmark includes constructed defects. All 20 design-confounding examples use synthetic arm pooling. One human annotator assessed agreement with the labeling pipeline. Broader evidence is needed for other study designs, languages, and multi-variant claims.
+The test set includes 20 synthetic design-confounding examples, five per scenario. They pool intervention and placebo arms, combine serum and plasma measurements, attribute a four-variant score to one variant, or select participants by post-treatment response without adjustment. One human annotator assessed agreement with the labeling pipeline. Broader evidence is needed for other study designs, languages, and multi-variant claims.
 
 Code and GenoHalt model artifacts are licensed under Apache-2.0. The benchmark is licensed under CC BY 4.0 and derives from CC0 and CC BY sources.
